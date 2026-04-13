@@ -1,0 +1,63 @@
+stages:
+  - annotate
+  - ablate-k
+  - test-significance
+  - make-figures
+  - followup
+  - report
+
+annotation:
+  image_dir: generated_faces_sdxl
+  output_csv: sdxl_face_demographics.csv
+  output_features: sdxl_face_features.npz
+  backend: clip
+  max_images: 1000
+  model_id: your-vision-model
+  api_base_url: https://your-vision-api.example/v1
+  api_key_env: VISION_API_KEY
+
+subspace:
+  prompt_path: gemini_facial_prompts.txt
+  output_dir: subspace_output
+  k: 5
+  model_id: openai/clip-vit-base-patch32
+  batch_size: 256
+  seed: 42
+
+ablation:
+  p_dir: step8_outputs
+  sd15_features: sd15_face_features.npz
+  sdxl_features: sdxl_face_features.npz
+  real_features: real_face_features.npz
+  k_values: [2, 3, 5, 8, 10, 16, 24]
+  repeats: 300
+  sample_size: 100
+  seed: 42
+  out_csv: step14_balanced_k_results.csv
+  out_md: step14_balanced_k_summary.md
+
+significance:
+  p_dir: step8_outputs
+  sd15_features: sd15_face_features.npz
+  sdxl_features: sdxl_face_features.npz
+  real_features: real_face_features.npz
+  k_values: [2, 3, 5, 8, 10, 16, 24]
+  repeats: 300
+  sample_size: 100
+  seed: 42
+  out_summary: step15_significance_table.csv
+  out_replicates: step15_bootstrap_replicates.csv
+  out_md: step15_significance_report.md
+
+figures:
+  step15_summary: step15_significance_table.csv
+  step15_replicates: step15_bootstrap_replicates.csv
+  sd15_demographics: sd15_face_demographics.csv
+  sdxl_demographics: sdxl_face_demographics.csv
+  out_dir: step16_figures
+
+followup:
+  out_dir: step20_followup
+
+report:
+  out_dir: benchmark_dist

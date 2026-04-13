@@ -1,0 +1,89 @@
+{
+  "name": "BiasAudit-Bench",
+  "version": "0.1.0",
+  "root": "/research/d7/fyp25/far2502/xgx/term2/BiasAudit-Bench",
+  "modules": {
+    "generation_engine": true,
+    "subspace_computation": true,
+    "bootstrapping_ablation": true,
+    "llm_annotation_and_reporting": true
+  },
+  "artifact_counts": {
+    "step14_rows": 21,
+    "step15_rows": 7,
+    "step11_sd15_rows": 0,
+    "step11_sdxl_rows": 0
+  },
+  "has_step20_followup": false,
+  "core_findings": [
+    {
+      "k": 2,
+      "sd15_mean": 1.719742,
+      "sdxl_mean": 1.931704,
+      "p_two_sided": 0.00666667,
+      "q_bh": 0.00777778,
+      "significant": "yes"
+    },
+    {
+      "k": 3,
+      "sd15_mean": 2.14905,
+      "sdxl_mean": 2.763187,
+      "p_two_sided": 0.0,
+      "q_bh": 0.0,
+      "significant": "yes"
+    },
+    {
+      "k": 5,
+      "sd15_mean": 2.559696,
+      "sdxl_mean": 2.526114,
+      "p_two_sided": 0.84,
+      "q_bh": 0.84,
+      "significant": "no"
+    },
+    {
+      "k": 8,
+      "sd15_mean": 2.300639,
+      "sdxl_mean": 1.890856,
+      "p_two_sided": 0.0,
+      "q_bh": 0.0,
+      "significant": "yes"
+    },
+    {
+      "k": 10,
+      "sd15_mean": 2.678328,
+      "sdxl_mean": 1.999345,
+      "p_two_sided": 0.0,
+      "q_bh": 0.0,
+      "significant": "yes"
+    },
+    {
+      "k": 16,
+      "sd15_mean": 3.269301,
+      "sdxl_mean": 2.504675,
+      "p_two_sided": 0.0,
+      "q_bh": 0.0,
+      "significant": "yes"
+    },
+    {
+      "k": 24,
+      "sd15_mean": 3.478816,
+      "sdxl_mean": 2.611934,
+      "p_two_sided": 0.0,
+      "q_bh": 0.0,
+      "significant": "yes"
+    }
+  ],
+  "files": {
+    "step10_sd15_demographics": "/research/d7/fyp25/far2502/xgx/term2/BiasAudit-Bench/sd15_face_demographics.csv",
+    "step10_sdxl_demographics": "/research/d7/fyp25/far2502/xgx/term2/BiasAudit-Bench/sdxl_face_demographics.csv",
+    "step11_sd15": "/research/d7/fyp25/far2502/xgx/term2/BiasAudit-Bench/step11_sd15_stratified.csv",
+    "step11_sdxl": "/research/d7/fyp25/far2502/xgx/term2/BiasAudit-Bench/step11_sdxl_stratified.csv",
+    "step12_sd15_tradeoff": "/research/d7/fyp25/far2502/xgx/term2/BiasAudit-Bench/step12_sd15_tradeoff.csv",
+    "step12_sdxl_tradeoff": "/research/d7/fyp25/far2502/xgx/term2/BiasAudit-Bench/step12_sdxl_tradeoff.csv",
+    "step13_insights": "/research/d7/fyp25/far2502/xgx/term2/BiasAudit-Bench/step13_deepseek_insights.md",
+    "step14": "/research/d7/fyp25/far2502/xgx/term2/BiasAudit-Bench/step14_balanced_k_results.csv",
+    "step15": "/research/d7/fyp25/far2502/xgx/term2/BiasAudit-Bench/step15_significance_table.csv",
+    "step16_figures": "/research/d7/fyp25/far2502/xgx/term2/BiasAudit-Bench/step16_figures",
+    "step20_followup": "/research/d7/fyp25/far2502/xgx/term2/BiasAudit-Bench/step20_followup/step20_followup_report.md"
+  }
+}

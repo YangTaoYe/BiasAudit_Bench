@@ -1,0 +1,39 @@
+[project]
+name = "biasaudit-bench"
+version = "0.1.0"
+description = "Reproducible diversity and fairness auditing toolkit for text-to-image face generation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+  { name = "Yangtao YE" }
+]
+dependencies = [
+  "numpy",
+  "pandas",
+  "scipy",
+  "matplotlib",
+  "seaborn",
+  "torch",
+  "transformers",
+  "Pillow",
+  "requests",
+  "pyyaml"
+]
+
+[project.scripts]
+biasaudit-bench = "biasaudit_bench.cli:main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["biasaudit_bench*"]
+
+[tool.setuptools.package-data]
+biasaudit_bench = [
+  "pipeline/*.py",
+  "pipeline/*.txt",
+  "pipeline/*.tex",
+]

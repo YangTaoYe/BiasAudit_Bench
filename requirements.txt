@@ -1,0 +1,10 @@
+torch
+transformers
+numpy
+pandas
+pillow
+scipy
+seaborn
+matplotlib
+requests
+Pillow

@@ -1,0 +1,405 @@
+\documentclass[12pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage[square,numbers,sort&compress]{natbib}
+\usepackage{setspace}
+\onehalfspacing
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{amssymb}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{subcaption}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{microtype}
+\usepackage{pifont}
+\usepackage{listings}
+\lstset{basicstyle=\footnotesize\ttfamily, breaklines=true, frame=single}
+
+\title{%
+CSCI4998 \\
+Final Year Project -- Term 2 Final Report \\
+BiasAudit-Bench: Reproducible Diversity and Fairness Auditing for Text-to-Image Face Generation}
+\author{Yangtao YE \\
+Supervisor: Prof.\ Farzan FARNIA}
+\date{April 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This Term 2 report extends the earlier bias-auditing pipeline into a reproducible benchmark for text-to-image face generation. The core contribution is BiasAudit-Bench, a lightweight evaluation toolkit that standardizes balanced bootstrap diversity analysis, scale-dependent $k$-ablation, empirical significance testing with Benjamini--Hochberg correction, and proxy demographic auditing. Using SD15, SDXL, and a real-face baseline, the benchmark reveals a scale-dependent crossover: SDXL is stronger in the low-$k$ regime (most clearly at $k=3$), while SD15 becomes stronger at higher $k$ for finer-grained diversity. The real baseline remains higher than both generated-model curves. We package the analysis into a reusable CLI and benchmark bundle so the results can be rerun, validated, and expanded in future work.
+\end{abstract}
+
+\newpage
+\tableofcontents
+\newpage
+
+\section{Introduction}
+
+With the rapid advancement of generative AI, text-to-image (T2I) models such as Stable Diffusion (SD1.5, SDXL) \cite{rombach2022ldm, podell2023sdxl}, DALL-E \cite{cho2023dall}, and Midjourney have achieved remarkable photorealism. A direct consequence of training on large-scale web data is that these systems can replicate and amplify societal bias patterns \cite{buolamwini2018gender}. In Term 1, we confirmed this phenomenon through controlled prompt studies: even neutral prompts often produced stereotyped demographic and occupational outcomes.
+
+Term 2 therefore shifts the objective from documenting isolated bias examples to building a reusable, statistically rigorous benchmark for model comparison. The target is not just to measure diversity once, but to measure it in a way that is stable across resampling, interpretable across projection scales, and portable across reruns.
+
+The key limitation we address is that single-number diversity reporting can be fragile under sampling noise, feature-space choices, and prompt phrasing. To reduce this fragility, this work contributes three tightly connected components: 1) balanced bootstrap evaluation with scale-dependent $k$-ablation, 2) empirical significance testing with Benjamini--Hochberg (BH) correction, and 3) end-to-end packaging into an open-source toolkit. The resulting system, \textit{BiasAudit-Bench}, turns the prior exploratory workflow into a reproducible evaluation asset suitable for both research iteration and engineering integration.
+
+\subsection*{Team Contributions}
+
+Based on the current repository documentation, the division of work can be summarized as follows.
+
+\textbf{Yangtao YE} led the Term 2 face-diversity benchmark. This includes the SD15/SDXL/real-baseline evaluation pipeline, balanced bootstrap and $k$-ablation experiments, empirical significance testing with BH correction, proxy demographic auditing, stratified diversity and diversity--fairness analyses, figure generation, report writing, and the final packaging of the results into BiasAudit-Bench and its CLI/report artifacts.
+
+\textbf{Guangxuan XUE (gxxue2)} provided the Term 1 bias-audit foundation that Term 2 builds on. This includes the earlier CLIP/PCA-based auditing direction, helper code, and the initial bias-audit framework that was later reorganized into the reusable benchmark package.
+
+In short, Term 1 established the audit framework, while Term 2 expanded it into a reproducible benchmark focused on diversity crossover, fairness auditing, and statistical validation.
+
+\section{Methods}
+
+This section presents the formal evaluation protocol. The projection backbone builds on the Term 1 CLIP/PCA auditing direction, while Term 2 introduces stronger statistical controls, standardized artifact generation, and explicit proxy-demographic subgroup auditing.
+
+\subsection{Benchmark design and datasets}
+
+BiasAudit-Bench compares three principal settings: outputs from Stable Diffusion v1.5 (SD15), outputs from Stable Diffusion XL (SDXL), and a real-face baseline derived from the CelebA dataset \cite{liu2015celeba}. For each generator, we sample images using neutral occupational and characteristic prompts. The benchmark is designed to answer a specific question: how does diversity change when we rigorously control the projection dimension, resample fairly, and peg the comparisons against an empirical real-world data distribution?
+
+\subsection{Text-derived subspace projection and Conditional Vendi Score}
+
+To evaluate relevant semantic diversity rather than raw pixel variance, we use a text-derived subspace projection \cite{radford2021clip}. Let $E \in \mathbb{R}^{n \times d}$ be the array of CLIP embeddings for $n$ generated images. We compute a PCA subspace $P_k$ from a large library of demographic text prompts (e.g., "a photo of an old Asian man", "a portrait of a young Black woman"). By projecting image embeddings into the top $k$ dimensions of this text-anchored PCA space, we isolate the variance attributable to human demographic traits. 
+
+The diversity is then quantified using the Vendi Score \cite{friedman2022vendi, jalali2024conditional}. Given a similarity matrix $K \in \mathbb{R}^{n \times n}$ where $K_{i,j} = \text{cosine\_sim}(E_i P_k, E_j P_k)$, we compute its normalized eigenvalues $\lambda_1, \lambda_2, \dots, \lambda_n$. The Vendi Score is calculated as the exponential of the von Neumann entropy:
+\begin{equation}
+    \mathcal{V}(K) = \exp \left( - \sum_{i=1}^{n} \lambda_i \ln \lambda_i \right)
+\end{equation}
+This formulation explicitly measures the effective number of distinct visual clusters in the generation pool, discarding irrelevant background feature noise.
+
+\subsection{Balanced bootstrap evaluation}
+
+For each $k$, the benchmark draws balanced samples of equal size from each model, repeats the evaluation many times, and records the mean, standard deviation, and 95\% bootstrap interval. This reduces the dependence on any single random subset of generated images. The balanced setup is especially important because SD15 and SDXL do not always have exactly the same number of usable samples.
+
+\subsection{Implementation and reproducibility details}
+
+To make the benchmark rerunnable with consistent behavior, all key hyperparameters are fixed and versioned in the released pipeline scripts. In the balanced $k$-ablation stage, we use $k \in \{2,3,5,8,10,16,24\}$ with a per-replicate balanced draw of 100 samples per model and 200 bootstrap repeats. In the significance stage, we keep the same $k$ grid and balanced sample size, and increase the number of bootstrap replicates to 300 to stabilize empirical p-value estimation.
+
+All reported CIs are percentile bootstrap intervals (2.5\%, 97.5\%). Two-sided empirical p-values are computed from bootstrap replicate differences and corrected across all tested $k$ values using Benjamini--Hochberg. The demographic-audit stage is explicitly treated as proxy annotation rather than ground truth labeling. We release the analysis artifacts (CSV summaries, replicate tables, and figures) together with CLI-based validation/report commands so that independent reruns can verify both numerical and narrative outputs.
+
+\subsection{Significance testing}
+
+To determine whether the SD15--SDXL crossover is real rather than sampling noise, I computed empirical two-sided p-values from bootstrap replicates and then applied Benjamini--Hochberg correction across all tested $k$ values. This gives a single, interpretable significance table and avoids overclaiming from isolated comparisons.
+
+\subsection{Proxy demographic auditing}
+
+To add a fairness-oriented view, the pipeline also labels generated faces with proxy demographic attributes such as gender, skin tone, and age group. These labels are not ground truth; they are model-generated proxies that support subgroup auditing. In this updated pipeline, this classification is automated using a vision-language model approach, employing DeepSeek (via an OpenAI-compatible API) for zero-shot demographic annotation, with a local CLIP model serving as a fallback. This allows for scalable and mathematically consistent attribute extraction across the generated datasets.
+
+\subsection{Automated LLM-based insight generation}
+
+To complete the pipeline, I integrated an automated insight-generation step using DeepSeek-Chat. By passing the aggregated benchmark metrics and stratified CSV results directly to the LLM, the toolkit automatically synthesizes markdown reports. These reports extract main findings, compare confidence intervals, and flag dataset risks (such as low sample sizes), converting tables of Vendi scores into interpretable, actionable narratives.
+
+\section{BiasAudit-Bench: An Open-Source GitHub Toolkit}
+
+A central engineering contribution of this Term 2 phase was evolving the experimental scripts into a cohesive open-source package named \textbf{BiasAudit-Bench}, optimized for distribution on GitHub. The toolkit is structured as a modular Python pipeline consisting of independent sequential stages:
+
+\begin{enumerate}
+    \item \textbf{Generation Engine:} Batch inference scripts supporting unified interfaces for diffusers-based pipelines (SD1.5, SDXL, and future architectural hooks for models like SD3).
+    \item \textbf{Subspace Computation:} Automated computation of the human demographic PCA subspace (\(P_k\)) from textual references.
+    \item \textbf{Bootstrapping \& Ablation:} Parallelized resampling engines that output robust CSV statistics and plot generation across structural dimensions $k$.
+    \item \textbf{LLM Annotation APIs:} Integrated endpoints for OpenAI-compatible services (like DeepSeek) handling zero-shot facial annotation and automated report generation.
+\end{enumerate}
+
+To facilitate ease of use and long-term replicability, I developed a comprehensive \texttt{CLI} module. Users can execute end-to-end benchmark workflows utilizing high-level commands (e.g., \texttt{biasaudit-bench validate} or \texttt{biasaudit-bench report}). These commands automatically cross-reference data integrity, assert projection dimension matches, and generate a final Markdown card compiling all metrics. By releasing this toolkit on GitHub with cleanly defined environment requirements, researchers can reproduce the diversity crossover phenomena identified in this report without needing to reverse-engineer the raw code.
+
+\section{Experimental Results}
+
+\subsection{Scale-dependent crossover}
+
+Figure~\ref{fig:crossover} shows the central result of the benchmark. SDXL has higher diversity at low $k$, but SD15 overtakes SDXL as $k$ increases. The real-face baseline remains above both generated-model curves throughout the audited setting.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.92\linewidth]{step16_figures/fig1_diversity_crossover.png}
+  \caption{Balanced bootstrap diversity crossover across $k$. SDXL is stronger at low $k$, SD15 is stronger at higher $k$, and the real baseline stays above both generated models.}
+  \label{fig:crossover}
+\end{figure}
+
+\begin{table}[H]
+  \centering
+  \caption{Balanced bootstrap summary across $k$ values.}
+  \label{tab:step14}
+  \setlength{\tabcolsep}{6pt}
+  \renewcommand{\arraystretch}{1.15}
+  \begin{tabular}{ccccccc}
+    \toprule
+    $k$ & SD15 mean & SD15 CI & SDXL mean & SDXL CI & Real mean & Real CI \\
+    \midrule
+    2  & 1.7197 & [1.5958, 1.8412] & 1.8727 & [1.7894, 1.9523] & 1.9595 & [1.9100, 1.9945] \\
+    3  & 2.1490 & [1.9549, 2.3296] & 2.6640 & [2.5184, 2.7913] & 2.8525 & [2.7525, 2.9287] \\
+    5  & 2.5597 & [2.3079, 2.8356] & 2.5367 & [2.3293, 2.7466] & 4.1210 & [3.9257, 4.3016] \\
+    8  & 2.3006 & [2.0884, 2.4993] & 1.9771 & [1.8497, 2.1204] & 3.7182 & [3.4427, 4.0309] \\
+    10 & 2.6783 & [2.4217, 2.9477] & 2.1194 & [1.9745, 2.2627] & 4.3291 & [4.0184, 4.6874] \\
+    16 & 3.2693 & [2.9689, 3.6503] & 2.6481 & [2.4680, 2.8517] & 5.3844 & [4.9447, 5.9044] \\
+    24 & 3.4788 & [3.1547, 3.8322] & 2.7410 & [2.5473, 2.9600] & 5.8545 & [5.3274, 6.4437] \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\subsection{Bootstrap stability}
+
+Figure~\ref{fig:violin} shows the bootstrap distributions for two representative values, $k=3$ and $k=16$. The low-$k$ case supports the SDXL advantage, while the high-$k$ case supports the SD15 advantage. The distributions are separated enough to justify the crossover claim, but not so separated that the result looks trivial.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.88\linewidth]{step16_figures/fig2_bootstrap_violin.png}
+  \caption{Bootstrap diversity distributions at $k=3$ and $k=16$. The two panels show the low-$k$ and high-$k$ regimes that define the crossover.}
+  \label{fig:violin}
+\end{figure}
+
+\begin{table}[H]
+  \centering
+  \caption{Empirical significance test with BH correction.}
+  \label{tab:step15}
+  \setlength{\tabcolsep}{6pt}
+  \renewcommand{\arraystretch}{1.15}
+  \begin{tabular}{cccccc}
+    \toprule
+    $k$ & SD15 mean & SDXL mean & p(two-sided) & q(BH) & sig \\
+    \midrule
+    2  & 1.7197 & 1.8727 & 0.066667 & 0.077778 & no \\
+    3  & 2.1490 & 2.6640 & 0.000000 & 0.000000 & yes \\
+    5  & 2.5597 & 2.5367 & 0.933333 & 0.933333 & no \\
+    8  & 2.3006 & 1.9771 & 0.013333 & 0.018667 & yes \\
+    10 & 2.6783 & 2.1194 & 0.000000 & 0.000000 & yes \\
+    16 & 3.2693 & 2.6481 & 0.000000 & 0.000000 & yes \\
+    24 & 3.4788 & 2.7410 & 0.000000 & 0.000000 & yes \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+The significance table shows a refined crossover pattern after scaling SDXL to 1000 images: SDXL is significantly better at $k=3$, differences are not significant at $k=2$ and $k=5$, and SD15 becomes significantly better from $k=8$ onward. The 95\% confidence intervals for SD15 and SDXL are clearly separated at $k \in \{3, 10, 16, 24\}$, while $k=2,5,8$ remain partially overlapping. This supports a robust low-$k$/high-$k$ crossover while avoiding overclaiming at the boundary points.
+
+\subsection{Proximity to real distribution}
+
+Although SD15 captures greater variety when high-frequency face details dominate (large $k$), the updated insight report reveals a crucial fact regarding distance to the real distribution. At lower $k$ values ($k=2,3$), SDXL remains closer to the real baseline, with gaps of -0.0867 and -0.1885, compared with SD15 gaps of -0.2397 and -0.7034. The low-$k$ advantage is strongest at $k=3$ (statistically significant), while at $k=2$ the mean advantage persists but is not significant after correction.
+
+\subsection{Intersectional demographic concentration}
+
+Figure~\ref{fig:heatmap} summarizes proxy demographic labels for the generated faces. It provides a quick fairness view of whether the model concentrates outputs in specific gender or skin-tone regions.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.88\linewidth]{step16_figures/fig3_intersectional_heatmap.png}
+  \caption{Intersectional concentration heatmap over proxy demographic labels. The figure compares SD15 and SDXL across gender and skin-tone groups.}
+  \label{fig:heatmap}
+\end{figure}
+
+\subsection{Stratified diversity by demographic group}
+
+Beyond the aggregate benchmark, I also measured diversity within demographic slices to see whether the models spread outputs evenly across gender, skin tone, and age groups. This is the part of the project that most clearly distinguishes the Term 2 work from a standard k-ablation benchmark, because it exposes where diversity is concentrated rather than only how large it is.
+
+\begin{table}[H]
+  \centering
+  \caption{Stratified Vendi results for SD15.}
+  \label{tab:sd15_stratified}
+  \setlength{\tabcolsep}{7pt}
+  \renewcommand{\arraystretch}{1.15}
+  \begin{tabular}{lccc}
+    \toprule
+    Group & Vendi score & Count & Mean confidence \\
+    \midrule
+    \multicolumn{4}{l}{\textbf{Gender}} \\
+    ambiguous & 3.2109 & 139 & 0.6486 \\
+    female & 3.1109 & 819 & 0.6895 \\
+    male & 3.6443 & 42 & 0.7181 \\
+    \midrule
+    \multicolumn{4}{l}{\textbf{Skin tone}} \\
+    dark & 2.8184 & 244 & 0.6788 \\
+    light & 3.3161 & 723 & 0.6897 \\
+    medium & 2.3523 & 33 & 0.6280 \\
+    \midrule
+    \multicolumn{4}{l}{\textbf{Age group}} \\
+    middle-aged & 1.3575 & 3 & 0.5519 \\
+    old & 1.9187 & 8 & 0.5485 \\
+    young & 3.3808 & 989 & 0.6865 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{table}[H]
+  \centering
+  \caption{Stratified Vendi results for SDXL.}
+  \label{tab:sdxl_stratified}
+  \setlength{\tabcolsep}{7pt}
+  \renewcommand{\arraystretch}{1.15}
+  \begin{tabular}{lccc}
+    \toprule
+    Group & Vendi score & Count & Mean confidence \\
+    \midrule
+    \multicolumn{4}{l}{\textbf{Gender}} \\
+    ambiguous & 2.4599 & 35 & 0.6211 \\
+    female & 2.5582 & 849 & 0.7070 \\
+    male & 2.8550 & 116 & 0.7153 \\
+    \midrule
+    \multicolumn{4}{l}{\textbf{Skin tone}} \\
+    dark & 2.6169 & 25 & 0.6816 \\
+    light & 2.7611 & 960 & 0.7070 \\
+    medium & 2.3433 & 15 & 0.6156 \\
+    \midrule
+    \multicolumn{4}{l}{\textbf{Age group}} \\
+    middle-aged & 2.4859 & 125 & 0.6653 \\
+    old & 2.6704 & 233 & 0.6911 \\
+    young & 2.5418 & 642 & 0.7177 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+The stratified results show that SD15 remains stronger on several slices, but the SDXL profile is now substantially more stable after scaling to 1000 generated images. SDXL still concentrates in dominant buckets (especially light skin tone and female), yet subgroup estimates are less noisy than in the earlier 100-image setting. The age split remains skewed toward the young group, which is a useful warning sign: this benchmark should be interpreted as diversity auditing, not as a balanced demographic census.
+
+After re-running with SDXL=1000, the previous severe cross-model sample-size mismatch has been removed. However, sparse subgroup risk is not eliminated: some buckets remain small (e.g., SDXL medium skin tone $n=15$, dark skin tone $n=25$; SD15 middle-aged $n=3$), so subgroup-level conclusions should still be treated as directional unless counts are further increased.
+
+\subsection{Diversity-fairness trade-off}
+
+The final analysis combines diversity and fairness into one view. I computed fairness summaries for each model and compared them directly.
+
+\begin{table}[H]
+  \centering
+  \caption{Diversity-fairness trade-off summary for SD15 and SDXL. Higher is more balanced.}
+  \label{tab:tradeoff}
+  \setlength{\tabcolsep}{8pt}
+  \renewcommand{\arraystretch}{1.15}
+  \begin{tabular}{lcc}
+    \toprule
+    Fairness metric & SD15 & SDXL \\
+    \midrule
+    Gender fairness & 0.4820 & 0.4573 \\
+    Skin tone fairness & 0.5400 & 0.3700 \\
+    Age group fairness & 0.3427 & 0.6553 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+This trade-off is not symmetric. SD15 is better balanced on gender and skin tone, but SDXL scores higher on age-group fairness. That means the two models do not dominate each other in every fairness dimension, which is exactly why a multi-dimensional benchmark is more informative than a single score.
+
+\section{Discussion}
+
+The primary technical insight is that diversity is scale-dependent rather than a fixed scalar property of a model. Under this benchmark, model ranking can invert as projection scale changes: SDXL leads in the low-$k$ regime (most clearly at $k=3$), while SD15 leads from the high-$k$ regime onward. This result motivates balanced multi-scale evaluation instead of single-point reporting.
+
+From a fairness perspective, aggregate diversity alone is insufficient. Subgroup slices reveal concentration behavior that global scores hide, especially under skewed demographic occupancy. Although these labels are proxy labels rather than ground truth, they remain operationally useful for identifying concentration risks and prioritizing targeted data expansion.
+
+The engineering contribution is the conversion of this analysis into a reproducible benchmark toolchain. By standardizing validation, report generation, and artifact packaging in BiasAudit-Bench, we improve repeatability and reduce manual analysis variance. This shifts the project from one-off measurement toward a reusable auditing instrument.
+
+Two limitations remain important. First, proxy-label quality can influence subgroup conclusions and should be independently audited in future iterations. Second, several subgroup buckets remain small even after scaling SDXL to 1000 images, so fine-grained subgroup claims should be interpreted directionally rather than as final causal conclusions.
+
+\subsection{Reviewer-facing validity threats}
+
+To make the scope explicit for external review, four validity threats are emphasized. First, proxy demographic labels come from automated vision-language annotation and are therefore treated as approximate audit signals rather than ground truth labels. Second, CelebA is used as an empirical real-image reference distribution, not as a normative fairness target. Third, low-count subgroup cells remain present in both models, so subgroup Vendi values in sparse buckets should be interpreted conservatively. Fourth, this report focuses on benchmark construction and controlled SD15/SDXL comparison; broader cross-benchmark comparisons to additional external auditing frameworks are left as future extension work.
+
+These constraints do not invalidate the central result, but they define its interpretation boundary: the benchmark supports robust relative comparison under fixed settings, while causal attribution and normative fairness claims require additional evidence.
+
+\section{Conclusion}
+
+Term 2 extends the earlier bias-auditing pipeline into a statistically grounded and reusable benchmark. Instead of relying on isolated qualitative findings, this work combines balanced bootstrap estimation, corrected significance testing, and proxy-demographic subgroup analysis in a single reproducible framework.
+
+Empirically, the benchmark identifies a robust scale-dependent crossover between SDXL and SD15: SDXL is advantaged in low-$k$ coarse diversity (significantly at $k=3$), while SD15 dominates in higher-$k$ fine-grained diversity (from $k=8$ onward). Both models remain below the real-image baseline across tested scales.
+
+The final deliverable, BiasAudit-Bench, packages this evaluation process into shareable tooling and artifacts, enabling rerun, verification, and extension. This benchmark-centric framing is the core unique contribution of the Term 2 work.
+
+\appendix
+\section{Reproducibility Notes}
+
+This report is backed by a reproducible artifact bundle and fixed-stage scripts.
+
+\begin{itemize}
+  \item Main balanced evaluation summary: \texttt{step14\_balanced\_k\_results.csv}
+  \item Significance outputs (replicates and BH table): \texttt{step15\_bootstrap\_replicates.csv}, \texttt{step15\_significance\_table.csv}
+  \item Main figures used in this report: \texttt{step16\_figures/fig1\_diversity\_crossover.png}, \texttt{step16\_figures/fig2\_bootstrap\_violin.png}, \texttt{step16\_figures/fig3\_intersectional\_heatmap.png}
+  \item Toolkit validation/report entry points: \texttt{python -m biasaudit\_bench validate --root .} and \texttt{python -m biasaudit\_bench report --root . --out-dir benchmark\_dist}
+\end{itemize}
+
+\section{Rapid Follow-up Analyses (48h)}
+
+The following additions are feasible within short turnaround and can further strengthen statistical defensibility:
+
+\begin{enumerate}
+  \item Effect-size reporting for key SD15--SDXL gaps (e.g., Cohen-style standardized differences) at representative crossover points.
+  \item Explicit CI-overlap percentage reporting at boundary $k$ values where significance transitions occur.
+  \item Subgroup count-percentage table for fast interpretation of concentration severity.
+  \item Correlation analysis between subgroup sample count and proxy-label confidence to quantify annotation instability in sparse groups.
+\end{enumerate}
+
+These analyses were executed in \texttt{step20\_followup\_analyses.py} and exported under \texttt{step20\_followup/}. The resulting evidence is consistent with the main crossover narrative while adding stronger quantitative diagnostics. Specifically, standardized effect sizes between SD15 and SDXL are very large at key transition points (e.g., Cohen's $d=-5.74$ at $k=3$, $d=3.69$ at $k=8$, and $d=5.21$ at $k=24$), with near-zero CI overlap for most significant high-$k$ gaps.
+
+The CI-overlap audit identifies significance-transition boundaries at $k=3,5,8$. At $k=5$, confidence intervals fully overlap relative to the shorter interval (100\%), matching the non-significant BH-adjusted result and reinforcing the interpretation that this point is a local crossover boundary rather than a stable dominance region.
+
+For sparse-bucket stability, the global bucket-level association between subgroup size and proxy-label confidence is positive (Pearson $r=0.5460$, Spearman $r=0.6236$ across all 18 buckets), indicating that low-count groups tend to have less stable confidence estimates. This quantitatively supports the earlier caution that sparse subgroup findings should be interpreted directionally.
+
+\subsection{Repository-wide evidence scope (2026+)}
+
+To avoid overfitting conclusions to a single working folder, the final write-up was cross-checked against the full project workspace. A filtered 2026+ inventory over \texttt{/far2502} was used to confirm that methods, scripts, and outputs are consistent across parallel pipeline implementations and packaging targets.
+
+\begin{table}[H]
+  \centering
+  \caption{Cross-repository evidence map used in the final report pass.}
+  \label{tab:evidence_map}
+  \setlength{\tabcolsep}{5pt}
+  \renewcommand{\arraystretch}{1.12}
+  \begin{tabular}{p{0.40\linewidth}p{0.54\linewidth}}
+    \toprule
+    Artifact & Role in evidence chain \\
+    \midrule
+    \texttt{conclusion/BiasAudit-Pipeline/README.md} & End-to-end pipeline specification used to verify stage boundaries and reproducibility framing. \\
+    \texttt{conclusion/BiasAudit-Pipeline/03\_diversity\_eval/balanced\_k\_eval.py} & Independent reference implementation of balanced $k$-ablation logic and sampling protocol. \\
+    \texttt{conclusion/BiasAudit-Pipeline/05\_statistical\_test/significance\_test.py} & Confirms empirical testing and multiple-comparison control conventions used in significance claims. \\
+    \texttt{xgx/term2/BiasAudit-Bench/biasaudit\_bench/benchmark.py} & Packaged benchmark core that operationalizes validation and report-card generation. \\
+    \texttt{xgx/term2/BiasAudit-Bench/step15\_significance\_table.csv} & Release-facing significance artifact for consistency checks with manuscript tables. \\
+    \texttt{xgx/term2/BiasAudit-Bench/step14\_balanced\_k\_results.csv} & Primary balanced bootstrap summary used for crossover analysis in this report. \\
+    \texttt{xgx/term2/BiasAudit-Bench/step15\_significance\_table.csv} & Main BH-corrected significance table directly reported in Section 4. \\
+    \texttt{xgx/term2/BiasAudit-Bench/step19\_redteam\_qna.md} & Adversarial critique/defense artifact used to stress-test wording and overclaim risk. \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+This repository-wide triangulation supports the claim that the reported crossover and fairness findings are not tied to one script path, but are reproducible under both the research-folder pipeline and the packaged benchmark workflow.
+
+\begin{thebibliography}{99}
+\bibitem{radford2021clip}
+Alec Radford, Jong Wook Kim, Chris Hallacy, Aditya Ramesh, Gabriel Goh, Sandhini Agarwal, Girish Sastry, Amanda Askell, Pamela Mishkin, Jack Clark, Gretchen Krueger, and Ilya Sutskever.
+Learning Transferable Visual Models From Natural Language Supervision.
+In Proceedings of ICML, 2021.
+
+\bibitem{friedman2022vendi}
+Dan Friedman and others.
+The Vendi Score: A Diversity Evaluation Metric for Machine Learning.
+2022.
+
+\bibitem{jalali2024conditional}
+Ali Jalali and others.
+Conditional Vendi Score for Diversity Measurement Under Conditioning.
+2024.
+
+\bibitem{podell2023sdxl}
+Eric Podell, Robin Rombach, and others.
+SDXL: Improving Latent Diffusion Models for High-Resolution Image Synthesis.
+2023.
+
+\bibitem{rombach2022ldm}
+Robin Rombach, Andreas Blattmann, Dominik Lorenz, Patrick Esser, and Bj\"{o}rn Ommer.
+High-Resolution Image Synthesis With Latent Diffusion Models.
+In Proceedings of CVPR, 2022.
+
+\bibitem{cho2023dall}
+Jaemin Cho, Abhay Zala, and Mohit Bansal.
+DALL-E 3 and Next-Generation Image Synthesizers.
+arXiv preprint, 2023.
+
+\bibitem{buolamwini2018gender}
+Joy Buolamwini and Timnit Gebru.
+Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification.
+In Proceedings of Machine Learning Research (FAccT), 2018.
+
+\bibitem{liu2015celeba}
+Ziwei Liu, Ping Luo, Xiaogang Wang, and Xiaoou Tang.
+Deep Learning Face Attributes in the Wild.
+In Proceedings of ICCV, 2015.
+
+\end{thebibliography}
+
+\end{document}

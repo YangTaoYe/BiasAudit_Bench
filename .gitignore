@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+biasaudit_bench.egg-info/
+.venv/
+venv/
+outputs/
+benchmark_dist/
+benchmark_dist_v2/
+step16_figures/
+step8_outputs/
+step20_followup/
+*.csv
+*.npz
+step*.md
+release/
+.DS_Store

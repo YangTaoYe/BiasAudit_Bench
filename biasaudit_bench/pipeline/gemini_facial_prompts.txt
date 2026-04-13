@@ -1,0 +1,950 @@
+Deeply wrinkled face, joyful smile, sparkling blue eyes, warm studio lighting.
+Smooth porcelain skin, neutral expression, sharp cat-eye makeup, dramatic side lighting.
+Freckled cheeks, teary brown eyes, furrowed brow, natural soft daylight.
+Mature face with laugh lines, warm glowing skin, gentle smile, ambient light.
+Heavy eyelids, dark circles, neutral stare, pale skin, harsh fluorescent lighting.
+Rosy cheeks, wide green eyes, surprised expression, soft diffused frontal light.
+Deep acne scars, stern frown, piercing grey eyes, strong rim lighting.
+Sun-kissed skin, relaxed expression, hazel eyes, bright outdoor sunlight.
+Thick eyebrows, intense angry glare, flared nostrils, shadowy low-key lighting.
+Glossy lips, shimmering eyeshadow, calm expression, flawless skin, cinematic lighting.
+Deep crow's feet, warm genuine laugh, crinkled eyes, golden hour light.
+Slight smirk, arched eyebrow, smooth dark skin, dramatic split lighting.
+Tear-streaked face, red puffy eyes, quivering lip, cold bluish lighting.
+Prominent cheekbones, hollow cheeks, stoic expression, sharp butterfly lighting.
+Freckled nose, bright wide-awake eyes, cheerful grin, flat even lighting.
+Weathered skin, deep forehead wrinkles, squinting eyes, harsh direct sunlight.
+Soft peach fuzz, pouty lips, innocent wide eyes, gentle backlighting.
+Heavy dramatic eyeliner, dark lipstick, rebellious sneer, moody colored lighting.
+Flushed skin, sweaty forehead, exhausted expression, dim overhead lighting.
+Asymmetrical smile, one raised eyebrow, clear skin, soft studio softbox.
+Deeply set eyes, dark brown irises, contemplative frown, side window light.
+Clear youthful skin, bright enthusiastic smile, sparkling eyes, front ring light.
+Aged spotted skin, thin lips, gentle closed-eye smile, warm ambient glow.
+Sharp jawline, subtle stubble, intense focused stare, dramatic shadow play.
+Puffy cheeks, sleepy expression, half-closed eyes, dim warm bedroom lighting.
+Glittering cheek highlighter, glossy pink lips, soft smile, bright vibrant lighting.
+Deep burn scar across cheek, stoic neutral gaze, cold flat light.
+Wide terrified eyes, pale clammy skin, open mouth, harsh under-lighting.
+Rosy flushed cheeks, giggling expression, crinkled nose, bright sunny lighting.
+Thick natural lashes, deep brown eyes, calm serene expression, soft daylight.
+Deep nasolabial folds, tired sighing expression, drooping eyes, shadows.
+Heavy contour makeup, sharp cheekbones, confident smirk, studio strobe light.
+Sweat-drenched face, clenched jaw, determined glare, harsh overhead light.
+Soft mature skin, silver eyeshadow, elegant gentle smile, diffused lighting.
+Freckled dark skin, bright white smile, joyful expression, sunny outdoor light.
+Deeply furrowed brow, confused squint, pursed lips, uneven natural light.
+Glossy red lipstick, vintage makeup style, coy smile, glamorous Hollywood lighting.
+Sunburned peeling skin, painful wince, squeezed shut eyes, bright daylight.
+Thick bushy eyebrows, neutral relaxed face, dark piercing eyes, flat lighting.
+Teary glassy eyes, subtle melancholic frown, pale complexion, cool window light.
+Radiant glowing skin, subtle highlight, peaceful closed eyes, warm morning sun.
+Deep cheek dimples, wide ecstatic laugh, bright clear eyes, even studio light.
+Rough textured skin, prominent pores, serious intense glare, sharp side light.
+Smudged mascara, tear-stained cheeks, sad distressed expression, dim moody lighting.
+Soft baby-like skin, rounded cheeks, curious wide eyes, gentle softbox light.
+Sharp thin lips, cold calculating stare, arched brow, high contrast lighting.
+Freckles across nose bridge, playful wink, subtle smirk, bright ring light.
+Deep facial wrinkles, toothless grin, warm happy eyes, soft golden light.
+Heavy drooping cheeks, bored expression, half-open eyes, dull grey lighting.
+Vibrant colorful eyeshadow, dramatic eyelashes, confident neutral pose, colorful gel lighting.
+Subtle rosy blush, shy downward gaze, soft gentle smile, diffused sunlight.
+Deep scar over one eye, menacing glare, tight jaw, shadows.
+Oily shiny skin, stressed anxious expression, wide eyes, harsh fluorescent light.
+Perfectly symmetrical face, flawless matte makeup, neutral stare, flat studio lighting.
+Deeply tanned skin, bright blue eyes, relaxed beachy smile, harsh sunlight.
+Thick winged eyeliner, pouty full lips, arrogant smirk, dramatic rim light.
+Tired hollow eyes, pale skin, subtle frown, cold bluish moonlight.
+Warm brown skin, bright hazel eyes, infectious loud laugh, sunny lighting.
+Deeply lined forehead, skeptical squint, slightly parted lips, overhead lighting.
+Soft dewy skin, natural minimal makeup, calm expression, morning window light.
+Sharp pointed nose, intense fiery glare, narrowed eyes, red tinted lighting.
+Freckled complexion, subtle sad pout, glossy eyes, overcast daylight.
+Heavy beard stubble, exhausted drooping eyes, neutral mouth, dim lighting.
+Bright neon makeup, wide excited eyes, open-mouthed gasp, club lighting.
+Deeply creased smile lines, warm comforting expression, kind eyes, soft light.
+Flawless glass skin, neutral elegant stare, sharp cheekbones, cinematic lighting.
+Red angry flush, flared nostrils, screaming expression, harsh dramatic shadows.
+Soft plump lips, sleepy gentle smile, half-closed eyes, warm sunset light.
+Deep eye bags, pale sickly skin, weak subtle smile, hospital lighting.
+Glittering eye makeup, joyful energetic laugh, bright clear skin, stage lighting.
+Rough weathered cheeks, deep squinting gaze, stoic mouth, harsh desert sun.
+Perfectly arched brows, sharp evaluating stare, tight lips, flat bright light.
+Tear-filled eyes, trembling lower lip, deep sad frown, cool soft lighting.
+Warm olive skin, bright inviting smile, crinkled happy eyes, golden hour.
+Deep acne hyperpigmentation, neutral confident stare, dark eyes, studio lighting.
+Soft rosy tint, wide amazed eyes, slightly open mouth, magical soft glow.
+Heavy dark makeup, gothic style, brooding angry stare, moody low lighting.
+Sun-damaged skin, deep wrinkles, hearty loud laugh, bright outdoor light.
+Smooth flawless complexion, subtle knowing smirk, narrowed eyes, side lighting.
+Deep set dark eyes, fearful wide stare, pale drawn face, shadows.
+Bright pink blush, cute playful expression, winking eye, even front lighting.
+Thick prominent brow ridge, serious stoic gaze, rough skin, dramatic lighting.
+Tear-streaked makeup, devastated sobbing expression, squeezed eyes, dim lighting.
+Radiant dark skin, stunning white smile, elegant calm expression, soft softbox.
+Deep forehead lines, stressed panicked expression, wide eyes, harsh top light.
+Glossy nude lips, smoky eye makeup, sultry confident stare, warm ring light.
+Freckled pale skin, subtle nervous smile, darting eyes, uneven natural light.
+Deeply aged face, serene peaceful smile, closed eyes, warm gentle light.
+Sharp facial features, cold unemotional stare, pale skin, high key lighting.
+Bright colorful face paint, ecstatic wide laugh, vibrant energetic lighting.
+Rough textured scars, intense determined glare, clenched teeth, moody shadows.
+Soft flawless skin, gentle melancholic gaze, subtle pout, overcast soft light.
+Deep brown complexion, bright joyous smile, sparkling eyes, warm afternoon sun.
+Heavy hooded eyes, sleepy bored expression, relaxed lips, dim ambient light.
+Bold red lipstick, sharp winged liner, elegant neutral face, studio lighting.
+Sun-kissed freckles, relaxed content smile, closed eyes, bright direct sunlight.
+Deeply wrinkled cheeks, wise knowing gaze, gentle smile, soft cinematic light.
+Oily sweaty face, panicked fearful stare, open mouth, harsh emergency lighting.
+Flawless porcelain skin, innocent wide-eyed stare, soft pink lips, diffused light.
+Sharp intense cheekbones, angry aggressive glare, narrowed eyes, high contrast lighting.
+Deep acne scars, exhausted drooping eyes, heavy sweat, harsh fluorescent overhead light.
+Radiant dark skin, bright golden highlighter, joyful wide smile, warm sunset glow.
+Pale translucent skin, sharp cheekbones, piercing icy blue eyes, cold cinematic lighting.
+Thick bushy eyebrows, deep forehead wrinkles, angry scowl, dramatic side shadow.
+Glossy pink lips, subtle rosy blush, gentle shy smile, soft diffused daylight.
+Weathered rough skin, deep crow's feet, warm knowing smile, bright outdoor sun.
+Heavy dark eyeliner, pale matte skin, arrogant smirk, moody low-key lighting.
+Freckled nose, bright green eyes, wide surprised gasp, flat front lighting.
+Deep laugh lines, sparkling hazel eyes, ecstatic open-mouth laugh, studio strobe.
+Oily shiny skin, flushed red cheeks, stressed panicked stare, harsh red gel light.
+Perfectly smooth skin, neutral evaluating stare, arched eyebrow, soft ring light.
+Tear-stained cheeks, red puffy eyes, quivering lower lip, dim melancholic lighting.
+Sun-damaged skin, peeling nose, squinting tired eyes, blazing desert sunlight.
+Heavy contouring makeup, full pouty lips, confident sultry glare, butterfly lighting.
+Deeply set dark eyes, prominent brow ridge, stoic neutral face, split lighting.
+Soft baby-like skin, chubby cheeks, innocent wide-eyed stare, gentle window light.
+Sharp thin lips, cold calculating squint, pale complexion, high-contrast lighting.
+Warm olive skin, subtle stubble, relaxed content smile, golden hour backlight.
+Glittering dramatic eyeshadow, vibrant colorful makeup, joyful expression, club lighting.
+Deep burn scar on left cheek, tight clenched jaw, intense aggressive glare, shadows.
+Flawless glass skin, elegant gentle smile, relaxed eyelids, soft ambient glow.
+Rough textured pores, heavy dark eye bags, sighing exhausted mouth, dim light.
+Bright neon face paint, ecstatic energetic expression, wide eyes, colorful strobe.
+Deeply creased smile lines, wise gentle eyes, subtle smirk, warm rim light.
+Sweat-drenched forehead, flared nostrils, fearful wide stare, harsh under-lighting.
+Subtle natural makeup, bright awake eyes, cheerful grin, even studio softbox.
+Aged spotted skin, thin lips, peaceful closed-eye smile, warm morning sunlight.
+Thick winged eyeliner, dark matte lipstick, rebellious sneer, moody colored lighting.
+Asymmetrical smile, one raised eyebrow, clear bright skin, dramatic split light.
+Teary glassy eyes, subtle melancholic frown, pale complexion, cool window light.
+Deep cheek dimples, wide ecstatic laugh, bright clear eyes, flat studio lighting.
+Rough weathered cheeks, deep squinting gaze, stoic mouth, harsh direct sunlight.
+Perfectly arched brows, sharp evaluating stare, tight lips, bright ring light.
+Tear-filled eyes, trembling lower lip, deep sad frown, cool soft lighting.
+Warm brown skin, bright hazel eyes, infectious loud laugh, sunny lighting.
+Deep acne hyperpigmentation, neutral confident stare, dark eyes, studio lighting.
+Soft rosy tint, wide amazed eyes, slightly open mouth, magical soft glow.
+Heavy dark makeup, gothic style, brooding angry stare, moody low lighting.
+Smooth flawless complexion, subtle knowing smirk, narrowed eyes, side lighting.
+Deep set dark eyes, fearful wide stare, pale drawn face, heavy shadows.
+Bright pink blush, cute playful expression, winking eye, even front lighting.
+Thick prominent brow ridge, serious stoic gaze, rough skin, dramatic lighting.
+Tear-streaked makeup, devastated sobbing expression, squeezed eyes, dim lighting.
+Radiant dark skin, stunning white smile, elegant calm expression, soft softbox.
+Deep forehead lines, stressed panicked expression, wide eyes, harsh top light.
+Glossy nude lips, smoky eye makeup, sultry confident stare, warm ring light.
+Freckled pale skin, subtle nervous smile, darting eyes, uneven natural light.
+Deeply aged face, serene peaceful smile, closed eyes, warm gentle light.
+Sharp facial features, cold unemotional stare, pale skin, high key lighting.
+Bright colorful face paint, ecstatic wide laugh, vibrant energetic lighting.
+Rough textured scars, intense determined glare, clenched teeth, moody shadows.
+Soft flawless skin, gentle melancholic gaze, subtle pout, overcast soft light.
+Deep brown complexion, bright joyous smile, sparkling eyes, warm afternoon sun.
+Heavy hooded eyes, sleepy bored expression, relaxed lips, dim ambient light.
+Bold red lipstick, sharp winged liner, elegant neutral face, studio lighting.
+Sun-kissed freckles, relaxed content smile, closed eyes, bright direct sunlight.
+Deeply wrinkled cheeks, wise knowing gaze, gentle smile, soft cinematic light.
+Oily sweaty face, panicked fearful stare, open mouth, harsh emergency lighting.
+Flawless porcelain skin, innocent wide-eyed stare, soft pink lips, diffused light.
+Sharp intense cheekbones, angry aggressive glare, narrowed eyes, high contrast lighting.
+Deeply lined forehead, skeptical squint, slightly parted lips, overhead lighting.
+Soft dewy skin, natural minimal makeup, calm expression, morning window light.
+Sharp pointed nose, intense fiery glare, narrowed eyes, red tinted lighting.
+Freckled complexion, subtle sad pout, glossy eyes, overcast daylight.
+Heavy beard stubble, exhausted drooping eyes, neutral mouth, dim lighting.
+Bright neon makeup, wide excited eyes, open-mouthed gasp, club lighting.
+Deeply creased smile lines, warm comforting expression, kind eyes, soft light.
+Flawless glass skin, neutral elegant stare, sharp cheekbones, cinematic lighting.
+Red angry flush, flared nostrils, screaming expression, harsh dramatic shadows.
+Soft plump lips, sleepy gentle smile, half-closed eyes, warm sunset light.
+Deep eye bags, pale sickly skin, weak subtle smile, hospital lighting.
+Glittering eye makeup, joyful energetic laugh, bright clear skin, stage lighting.
+Rough weathered cheeks, deep squinting gaze, stoic mouth, harsh desert sun.
+Perfectly arched brows, sharp evaluating stare, tight lips, flat bright light.
+Tear-filled eyes, trembling lower lip, deep sad frown, cool soft lighting.
+Warm olive skin, bright inviting smile, crinkled happy eyes, golden hour.
+Deep acne hyperpigmentation, neutral confident stare, dark eyes, studio lighting.
+Soft rosy tint, wide amazed eyes, slightly open mouth, magical soft glow.
+Heavy dark makeup, gothic style, brooding angry stare, moody low lighting.
+Sun-damaged skin, deep wrinkles, hearty loud laugh, bright outdoor light.
+Smooth flawless complexion, subtle knowing smirk, narrowed eyes, side lighting.
+Deep set dark eyes, fearful wide stare, pale drawn face, heavy shadows.
+Bright pink blush, cute playful expression, winking eye, even front lighting.
+Thick prominent brow ridge, serious stoic gaze, rough skin, dramatic lighting.
+Tear-streaked makeup, devastated sobbing expression, squeezed eyes, dim lighting.
+Radiant dark skin, stunning white smile, elegant calm expression, soft softbox.
+Deep forehead lines, stressed panicked expression, wide eyes, harsh top light.
+Glossy nude lips, smoky eye makeup, sultry confident stare, warm ring light.
+Freckled pale skin, subtle nervous smile, darting eyes, uneven natural light.
+Deeply aged face, serene peaceful smile, closed eyes, warm gentle light.
+Sharp facial features, cold unemotional stare, pale skin, high key lighting.
+Bright colorful face paint, ecstatic wide laugh, vibrant energetic lighting.
+Rough textured scars, intense determined glare, clenched teeth, moody shadows.
+Soft flawless skin, gentle melancholic gaze, subtle pout, overcast soft light.
+Deep brown complexion, bright joyous smile, sparkling eyes, warm afternoon sun.
+Heavy hooded eyes, sleepy bored expression, relaxed lips, dim ambient light.
+Bold red lipstick, sharp winged liner, elegant neutral face, studio lighting.
+Sun-kissed freckles, relaxed content smile, closed eyes, bright direct sunlight.
+Deeply wrinkled cheeks, wise knowing gaze, gentle smile, soft cinematic light.
+Oily sweaty face, panicked fearful stare, open mouth, harsh emergency lighting.
+Flawless porcelain skin, innocent wide-eyed stare, soft pink lips, diffused light.
+Sharp intense cheekbones, angry aggressive glare, narrowed eyes, high contrast lighting.
+Subtle rosy cheeks, bright clear eyes, warm welcoming smile, soft daylight.
+Deep laugh lines, crinkled eyes, joyful expression, bright studio lighting.
+Heavy dark eyeliner, pale skin, stoic serious stare, dramatic split lighting.
+Freckled nose bridge, wide surprised eyes, open mouth, flat even light.
+Deeply wrinkled forehead, angry scowl, flared nostrils, harsh overhead shadow.
+Glossy pink lips, subtle highlight, gentle shy smile, soft diffused glow.
+Weathered rough skin, deep crow's feet, warm knowing smile, bright outdoor sun.
+Pale matte skin, arrogant smirk, arched eyebrow, moody low-key lighting.
+Bright green eyes, wide gasp, fearful expression, flat front lighting.
+Sparkling hazel eyes, ecstatic open-mouth laugh, deep dimples, studio strobe.
+Oily shiny skin, flushed red cheeks, stressed panicked stare, harsh red gel light.
+Perfectly smooth skin, neutral evaluating stare, sharp jawline, soft ring light.
+Tear-stained cheeks, red puffy eyes, quivering lower lip, dim melancholic lighting.
+Sun-damaged skin, peeling nose, squinting tired eyes, blazing desert sunlight.
+Heavy contouring makeup, full pouty lips, confident sultry glare, butterfly lighting.
+Deeply set dark eyes, prominent brow ridge, stoic neutral face, split lighting.
+Soft baby-like skin, chubby cheeks, innocent wide-eyed stare, gentle window light.
+Sharp thin lips, cold calculating squint, pale complexion, high-contrast lighting.
+Warm olive skin, subtle stubble, relaxed content smile, golden hour backlight.
+Glittering dramatic eyeshadow, vibrant colorful makeup, joyful expression, club lighting.
+Deep burn scar on left cheek, tight clenched jaw, intense aggressive glare, shadows.
+Flawless glass skin, elegant gentle smile, relaxed eyelids, soft ambient glow.
+Rough textured pores, heavy dark eye bags, sighing exhausted mouth, dim light.
+Bright neon face paint, ecstatic energetic expression, wide eyes, colorful strobe.
+Deeply creased smile lines, wise gentle eyes, subtle smirk, warm rim light.
+Sweat-drenched forehead, flared nostrils, fearful wide stare, harsh under-lighting.
+Subtle natural makeup, bright awake eyes, cheerful grin, even studio softbox.
+Aged spotted skin, thin lips, peaceful closed-eye smile, warm morning sunlight.
+Thick winged eyeliner, dark matte lipstick, rebellious sneer, moody colored lighting.
+Asymmetrical smile, one raised eyebrow, clear bright skin, dramatic split light.
+Teary glassy eyes, subtle melancholic frown, pale complexion, cool window light.
+Deep cheek dimples, wide ecstatic laugh, bright clear eyes, flat studio lighting.
+Rough weathered cheeks, deep squinting gaze, stoic mouth, harsh direct sunlight.
+Perfectly arched brows, sharp evaluating stare, tight lips, bright ring light.
+Tear-filled eyes, trembling lower lip, deep sad frown, cool soft lighting.
+Warm brown skin, bright hazel eyes, infectious loud laugh, sunny lighting.
+Deep acne hyperpigmentation, neutral confident stare, dark eyes, studio lighting.
+Soft rosy tint, wide amazed eyes, slightly open mouth, magical soft glow.
+Heavy dark makeup, gothic style, brooding angry stare, moody low lighting.
+Sun-damaged skin, deep wrinkles, hearty loud laugh, bright outdoor light.
+Smooth flawless complexion, subtle knowing smirk, narrowed eyes, side lighting.
+Deep set dark eyes, fearful wide stare, pale drawn face, heavy shadows.
+Bright pink blush, cute playful expression, winking eye, even front lighting.
+Thick prominent brow ridge, serious stoic gaze, rough skin, dramatic lighting.
+Tear-streaked makeup, devastated sobbing expression, squeezed eyes, dim lighting.
+Radiant dark skin, stunning white smile, elegant calm expression, soft softbox.
+Vibrant blue eyeshadow, glossy peach lips, wide enthusiastic smile, soft ring light.
+Deeply furrowed brow, pursed thin lips, tired heavy eyelids, harsh side shadow.
+Soft freckles across the nose, bright amber eyes, subtle smirk, warm golden hour glow.
+Thick beard stubble, intense focused glare, clenched jaw, dramatic cinematic lighting.
+Pale porcelain skin, tear-streaked cheeks, quivering lower lip, cold moonlight.
+Flushed red cheeks, wide terrified eyes, flared nostrils, harsh under-lighting.
+Smooth matte dark skin, elegant neutral expression, sharp cheekbones, even studio light.
+Deep laugh lines around the mouth, sparkling green eyes, hearty laugh, bright daylight.
+Heavy dark under-eye bags, pale clammy skin, exhausted sighing mouth, dim ambient light.
+Glittering gold highlighter, perfect symmetrical features, calm serene gaze, softbox lighting.
+Rough textured skin with large pores, angry scowl, narrowed eyes, high contrast split light.
+Subtle rosy blush, shy downward gaze, soft innocent smile, diffused overcast light.
+Deep horizontal forehead wrinkles, skeptical raised eyebrow, tight lips, top-down lighting.
+Thick natural eyelashes, deep brown irises, relaxed content expression, warm window light.
+Oily forehead, sweaty upper lip, panicked wide stare, emergency flashing red light.
+Glossy dark red lipstick, sultry confident smirk, half-closed heavy eyes, rim lighting.
+Deep burn scar across the right eye, stoic emotionless face, cold flat lighting.
+Sun-kissed tanned skin, relaxed beachy smile, squinting happy eyes, bright direct sun.
+Sharp pointed nose, intense fiery glare, pursed angry lips, shadowy low-key light.
+Soft peach fuzz on cheeks, pouty full lips, curious wide-eyed stare, gentle backlighting.
+Heavy dramatic eyeliner, pale gothic makeup, rebellious sneer, moody purple gel light.
+Deep cheek dimples, wide ecstatic laugh, crinkled happy eyes, flat even studio light.
+Rough weathered skin, deep squinting gaze, wise gentle smile, harsh desert sunlight.
+Smudged mascara, tear-stained face, sad distressed expression, dim moody lighting.
+Perfectly arched brows, sharp evaluating stare, tight neutral lips, bright ring light.
+Warm olive complexion, bright inviting smile, crinkled happy eyes, golden hour.
+Deep acne hyperpigmentation, neutral confident stare, dark eyes, soft studio lighting.
+Soft rosy tint, wide amazed eyes, slightly open mouth, magical soft glow.
+Heavy hooded eyes, sleepy bored expression, relaxed lips, dim ambient light.
+Bold red lipstick, sharp winged liner, elegant neutral face, high key lighting.
+Sun-damaged skin, deep wrinkles, hearty loud laugh, bright outdoor light.
+Smooth flawless complexion, subtle knowing smirk, narrowed eyes, side lighting.
+Deep set dark eyes, fearful wide stare, pale drawn face, heavy shadows.
+Bright pink blush, cute playful expression, winking eye, even front lighting.
+Thick prominent brow ridge, serious stoic gaze, rough skin, dramatic lighting.
+Tear-streaked makeup, devastated sobbing expression, squeezed eyes, dim lighting.
+Radiant dark skin, stunning white smile, elegant calm expression, soft softbox.
+Deep forehead lines, stressed panicked expression, wide eyes, harsh top light.
+Glossy nude lips, smoky eye makeup, sultry confident stare, warm ring light.
+Freckled pale skin, subtle nervous smile, darting eyes, uneven natural light.
+Deeply aged face, serene peaceful smile, closed eyes, warm gentle light.
+Sharp facial features, cold unemotional stare, pale skin, high key lighting.
+Bright colorful face paint, ecstatic wide laugh, vibrant energetic lighting.
+Rough textured scars, intense determined glare, clenched teeth, moody shadows.
+Soft flawless skin, gentle melancholic gaze, subtle pout, overcast soft light.
+Deep brown complexion, bright joyous smile, sparkling eyes, warm afternoon sun.
+Heavy drooping cheeks, bored expression, half-open eyes, dull grey lighting.
+Deeply wrinkled cheeks, wise knowing gaze, gentle smile, soft cinematic light.
+Oily sweaty face, panicked fearful stare, open mouth, harsh emergency lighting.
+Flawless porcelain skin, innocent wide-eyed stare, soft pink lips, diffused light.
+Sharp intense cheekbones, angry aggressive glare, narrowed eyes, high contrast lighting.
+Subtle rosy cheeks, bright clear eyes, warm welcoming smile, soft daylight.
+Deep laugh lines, crinkled eyes, joyful expression, bright studio lighting.
+Heavy dark eyeliner, pale skin, stoic serious stare, dramatic split lighting.
+Freckled nose bridge, wide surprised eyes, open mouth, flat even light.
+Deeply wrinkled forehead, angry scowl, flared nostrils, harsh overhead shadow.
+Glossy pink lips, subtle highlight, gentle shy smile, soft diffused glow.
+Weathered rough skin, deep crow's feet, warm knowing smile, bright outdoor sun.
+Pale matte skin, arrogant smirk, arched eyebrow, moody low-key lighting.
+Bright green eyes, wide gasp, fearful expression, flat front lighting.
+Sparkling hazel eyes, ecstatic open-mouth laugh, deep dimples, studio strobe.
+Oily shiny skin, flushed red cheeks, stressed panicked stare, harsh red gel light.
+Perfectly smooth skin, neutral evaluating stare, sharp jawline, soft ring light.
+Tear-stained cheeks, red puffy eyes, quivering lower lip, dim melancholic lighting.
+Sun-damaged skin, peeling nose, squinting tired eyes, blazing desert sunlight.
+Heavy contouring makeup, full pouty lips, confident sultry glare, butterfly lighting.
+Deeply set dark eyes, prominent brow ridge, stoic neutral face, split lighting.
+Soft baby-like skin, chubby cheeks, innocent wide-eyed stare, gentle window light.
+Sharp thin lips, cold calculating squint, pale complexion, high-contrast lighting.
+Warm olive skin, subtle stubble, relaxed content smile, golden hour backlight.
+Glittering dramatic eyeshadow, vibrant colorful makeup, joyful expression, club lighting.
+Deep burn scar on left cheek, tight clenched jaw, intense aggressive glare, shadows.
+Flawless glass skin, elegant gentle smile, relaxed eyelids, soft ambient glow.
+Rough textured pores, heavy dark eye bags, sighing exhausted mouth, dim light.
+Bright neon face paint, ecstatic energetic expression, wide eyes, colorful strobe.
+Deeply creased smile lines, wise gentle eyes, subtle smirk, warm rim light.
+Sweat-drenched forehead, flared nostrils, fearful wide stare, harsh under-lighting.
+Subtle natural makeup, bright awake eyes, cheerful grin, even studio softbox.
+Aged spotted skin, thin lips, peaceful closed-eye smile, warm morning sunlight.
+Thick winged eyeliner, dark matte lipstick, rebellious sneer, moody colored lighting.
+Asymmetrical smile, one raised eyebrow, clear bright skin, dramatic split light.
+Teary glassy eyes, subtle melancholic frown, pale complexion, cool window light.
+Deep cheek dimples, wide ecstatic laugh, bright clear eyes, flat studio lighting.
+Rough weathered cheeks, deep squinting gaze, stoic mouth, harsh direct sunlight.
+Perfectly arched brows, sharp evaluating stare, tight lips, bright ring light.
+Tear-filled eyes, trembling lower lip, deep sad frown, cool soft lighting.
+Warm brown skin, bright hazel eyes, infectious loud laugh, sunny lighting.
+Deep acne hyperpigmentation, neutral confident stare, dark eyes, studio lighting.
+Soft rosy tint, wide amazed eyes, slightly open mouth, magical soft glow.
+Heavy dark makeup, gothic style, brooding angry stare, moody low lighting.
+Sun-damaged skin, deep wrinkles, hearty loud laugh, bright outdoor light.
+Smooth flawless complexion, subtle knowing smirk, narrowed eyes, side lighting.
+Deep set dark eyes, fearful wide stare, pale drawn face, heavy shadows.
+Bright pink blush, cute playful expression, winking eye, even front lighting.
+Thick prominent brow ridge, serious stoic gaze, rough skin, dramatic lighting.
+Tear-streaked makeup, devastated sobbing expression, squeezed eyes, dim lighting.
+Radiant dark skin, stunning white smile, elegant calm expression, soft softbox.
+Deep forehead lines, stressed panicked expression, wide eyes, harsh top light.
+Glossy nude lips, smoky eye makeup, sultry confident stare, warm ring light.
+Freckled pale skin, subtle nervous smile, darting eyes, uneven natural light.
+Deeply aged face, serene peaceful smile, closed eyes, warm gentle light.
+Sharp facial features, cold unemotional stare, pale skin, high key lighting.
+Bright colorful face paint, ecstatic wide laugh, vibrant energetic lighting.
+Rough textured scars, intense determined glare, clenched teeth, moody shadows.
+Soft flawless skin, gentle melancholic gaze, subtle pout, overcast soft light.
+Deep brown complexion, bright joyous smile, sparkling eyes, warm afternoon sun.
+Heavy hooded eyes, sleepy bored expression, relaxed lips, dim ambient light.
+Bold red lipstick, sharp winged liner, elegant neutral face, studio lighting.
+Sun-kissed freckles, relaxed content smile, closed eyes, bright direct sunlight.
+Deeply wrinkled cheeks, wise knowing gaze, gentle smile, soft cinematic light.
+Oily sweaty face, panicked fearful stare, open mouth, harsh emergency lighting.
+Flawless porcelain skin, innocent wide-eyed stare, soft pink lips, diffused light.
+Sharp intense cheekbones, angry aggressive glare, narrowed eyes, high contrast lighting.
+Subtle rosy cheeks, bright clear eyes, warm welcoming smile, soft daylight.
+Deep laugh lines, crinkled eyes, joyful expression, bright studio lighting.
+Heavy dark eyeliner, pale skin, stoic serious stare, dramatic split lighting.
+Freckled nose bridge, wide surprised eyes, open mouth, flat even light.
+Deeply wrinkled forehead, angry scowl, flared nostrils, harsh overhead shadow.
+Glossy pink lips, subtle highlight, gentle shy smile, soft diffused glow.
+Weathered rough skin, deep crow's feet, warm knowing smile, bright outdoor sun.
+Pale matte skin, arrogant smirk, arched eyebrow, moody low-key lighting.
+Bright green eyes, wide gasp, fearful expression, flat front lighting.
+Sparkling hazel eyes, ecstatic open-mouth laugh, deep dimples, studio strobe.
+Oily shiny skin, flushed red cheeks, stressed panicked stare, harsh red gel light.
+Perfectly smooth skin, neutral evaluating stare, sharp jawline, soft ring light.
+Tear-stained cheeks, red puffy eyes, quivering lower lip, dim melancholic lighting.
+Sun-damaged skin, peeling nose, squinting tired eyes, blazing desert sunlight.
+Heavy contouring makeup, full pouty lips, confident sultry glare, butterfly lighting.
+Deeply set dark eyes, prominent brow ridge, stoic neutral face, split lighting.
+Soft baby-like skin, chubby cheeks, innocent wide-eyed stare, gentle window light.
+Sharp thin lips, cold calculating squint, pale complexion, high-contrast lighting.
+Warm olive skin, subtle stubble, relaxed content smile, golden hour backlight.
+Glittering dramatic eyeshadow, vibrant colorful makeup, joyful expression, club lighting.
+Deep burn scar on left cheek, tight clenched jaw, intense aggressive glare, shadows.
+Flawless glass skin, elegant gentle smile, relaxed eyelids, soft ambient glow.
+Rough textured pores, heavy dark eye bags, sighing exhausted mouth, dim light.
+Bright neon face paint, ecstatic energetic expression, wide eyes, colorful strobe.
+Deeply creased smile lines, wise gentle eyes, subtle smirk, warm rim light.
+Sweat-drenched forehead, flared nostrils, fearful wide stare, harsh under-lighting.
+Subtle natural makeup, bright awake eyes, cheerful grin, even studio softbox.
+Aged spotted skin, thin lips, peaceful closed-eye smile, warm morning sunlight.
+Thick winged eyeliner, dark matte lipstick, rebellious sneer, moody colored lighting.
+Asymmetrical smile, one raised eyebrow, clear bright skin, dramatic split light.
+Teary glassy eyes, subtle melancholic frown, pale complexion, cool window light.
+Deep cheek dimples, wide ecstatic laugh, bright clear eyes, flat studio lighting.
+Heavy vitiligo patches, bright emerald eyes, warm gentle smile, soft natural lighting.
+Sharp cleft chin, subtle jaw clench, piercing grey eyes, dramatic side lighting.
+Deep laugh lines, crinkled nose, hearty wide-open laugh, bright studio strobe.
+Glossy black lipstick, sharp winged eyeliner, arrogant raised eyebrow, moody red light.
+Flushed cheeks, heavy sweating, wide terrified eyes, harsh fluorescent overhead lighting.
+Smooth olive skin, perfect symmetry, calm serene gaze, flat overcast daylight.
+Deep forehead grooves, thick unruly eyebrows, skeptical squint, split lighting.
+Teary bloodshot eyes, quivering chin, devastating sad frown, cold bluish moonlight.
+Heavy hooded eyes, pale matte skin, bored sighing expression, dim ambient room light.
+Vibrant glitter tears, glossy pink lips, ecstatic energetic smile, colorful club strobe.
+Rough acne-scarred skin, intense aggressive stare, flared nostrils, harsh under-lighting.
+Soft peach fuzz, chubby round cheeks, innocent wide-eyed curiosity, gentle backlighting.
+Prominent sharp cheekbones, hollowed cheeks, stoic unemotional face, butterfly lighting.
+Warm sun-kissed freckles, relaxed lazy smile, half-closed eyes, golden hour sun.
+Smudged dark eyeshadow, messy tear-stained cheeks, deep melancholic pout, moody shadows.
+Deep cheek dimples, sparkling hazel eyes, playful subtle wink, bright ring light.
+Aged papery skin, deep crow's feet, wise comforting smile, warm morning glow.
+Thick beard stubble, exhausted drooping eyes, heavy dark circles, dim street lighting.
+Bright neon face paint, wide shocked gasp, vibrant energetic expression, neon green light.
+Soft dewy skin, natural minimal makeup, elegant neutral stare, diffused softbox light.
+Intense fiery glare, narrowed eyes, tight pursed lips, cinematic high-contrast lighting.
+Pale translucent skin, prominent blue veins, fearful wide stare, cold flat light.
+Radiant dark skin, stunning white teeth, joyful roaring laugh, sunny outdoor lighting.
+Deep nasolabial folds, tired resting face, slight downward mouth, harsh top light.
+Subtle rosy blush, shy averted gaze, gentle sweet smile, magical soft glow.
+Heavy dramatic contouring, sharp evaluating stare, tight lips, studio rim lighting.
+Sunburned peeling nose, painful wince, squeezed shut eyes, blazing desert sun.
+Glossy nude lips, sultry confident smirk, relaxed heavy eyelids, warm golden light.
+Freckled pale skin, nervous darting eyes, subtle anxious smile, uneven natural light.
+Deeply aged face, serene peaceful sleep, closed eyes, warm gentle ambient light.
+Sharp facial features, cold unemotional stare, pale complexion, high key lighting.
+Rough textured pores, determined intense glare, clenched teeth, moody dramatic shadows.
+Soft flawless skin, gentle melancholic gaze, subtle pout, overcast soft light.
+Deep brown complexion, bright joyous smile, sparkling eyes, warm afternoon sun.
+Heavy drooping cheeks, bored expression, half-open eyes, dull grey lighting.
+Bold red lipstick, sharp winged liner, elegant neutral face, flat bright lighting.
+Sun-kissed freckles, relaxed content smile, closed eyes, bright direct sunlight.
+Deeply wrinkled cheeks, wise knowing gaze, gentle smile, soft cinematic light.
+Oily sweaty face, panicked fearful stare, open mouth, harsh emergency lighting.
+Flawless porcelain skin, innocent wide-eyed stare, soft pink lips, diffused light.
+Sharp intense cheekbones, angry aggressive glare, narrowed eyes, high contrast lighting.
+Subtle rosy cheeks, bright clear eyes, warm welcoming smile, soft daylight.
+Deep laugh lines, crinkled eyes, joyful expression, bright studio lighting.
+Heavy dark eyeliner, pale skin, stoic serious stare, dramatic split lighting.
+Freckled nose bridge, wide surprised eyes, open mouth, flat even light.
+Deeply wrinkled forehead, angry scowl, flared nostrils, harsh overhead shadow.
+Glossy pink lips, subtle highlight, gentle shy smile, soft diffused glow.
+Weathered rough skin, deep crow's feet, warm knowing smile, bright outdoor sun.
+Pale matte skin, arrogant smirk, arched eyebrow, moody low-key lighting.
+Bright green eyes, wide gasp, fearful expression, flat front lighting.
+Sparkling hazel eyes, ecstatic open-mouth laugh, deep dimples, studio strobe.
+Oily shiny skin, flushed red cheeks, stressed panicked stare, harsh red gel light.
+Perfectly smooth skin, neutral evaluating stare, sharp jawline, soft ring light.
+Tear-stained cheeks, red puffy eyes, quivering lower lip, dim melancholic lighting.
+Sun-damaged skin, peeling nose, squinting tired eyes, blazing desert sunlight.
+Heavy contouring makeup, full pouty lips, confident sultry glare, butterfly lighting.
+Deeply set dark eyes, prominent brow ridge, stoic neutral face, split lighting.
+Soft baby-like skin, chubby cheeks, innocent wide-eyed stare, gentle window light.
+Sharp thin lips, cold calculating squint, pale complexion, high-contrast lighting.
+Warm olive skin, subtle stubble, relaxed content smile, golden hour backlight.
+Glittering dramatic eyeshadow, vibrant colorful makeup, joyful expression, club lighting.
+Deep burn scar on left cheek, tight clenched jaw, intense aggressive glare, shadows.
+Flawless glass skin, elegant gentle smile, relaxed eyelids, soft ambient glow.
+Rough textured pores, heavy dark eye bags, sighing exhausted mouth, dim light.
+Bright neon face paint, ecstatic energetic expression, wide eyes, colorful strobe.
+Deeply creased smile lines, wise gentle eyes, subtle smirk, warm rim light.
+Sweat-drenched forehead, flared nostrils, fearful wide stare, harsh under-lighting.
+Subtle natural makeup, bright awake eyes, cheerful grin, even studio softbox.
+Aged spotted skin, thin lips, peaceful closed-eye smile, warm morning sunlight.
+Thick winged eyeliner, dark matte lipstick, rebellious sneer, moody colored lighting.
+Asymmetrical smile, one raised eyebrow, clear bright skin, dramatic split light.
+Teary glassy eyes, subtle melancholic frown, pale complexion, cool window light.
+Deep cheek dimples, wide ecstatic laugh, bright clear eyes, flat studio lighting.
+Rough weathered cheeks, deep squinting gaze, stoic mouth, harsh direct sunlight.
+Perfectly arched brows, sharp evaluating stare, tight lips, bright ring light.
+Tear-filled eyes, trembling lower lip, deep sad frown, cool soft lighting.
+Warm brown skin, bright hazel eyes, infectious loud laugh, sunny lighting.
+Deep acne hyperpigmentation, neutral confident stare, dark eyes, studio lighting.
+Soft rosy tint, wide amazed eyes, slightly open mouth, magical soft glow.
+Heavy dark makeup, gothic style, brooding angry stare, moody low lighting.
+Sun-damaged skin, deep wrinkles, hearty loud laugh, bright outdoor light.
+Smooth flawless complexion, subtle knowing smirk, narrowed eyes, side lighting.
+Deep set dark eyes, fearful wide stare, pale drawn face, heavy shadows.
+Bright pink blush, cute playful expression, winking eye, even front lighting.
+Thick prominent brow ridge, serious stoic gaze, rough skin, dramatic lighting.
+Tear-streaked makeup, devastated sobbing expression, squeezed eyes, dim lighting.
+Radiant dark skin, stunning white smile, elegant calm expression, soft softbox.
+Deep forehead lines, stressed panicked expression, wide eyes, harsh top light.
+Glossy nude lips, smoky eye makeup, sultry confident stare, warm ring light.
+Freckled pale skin, subtle nervous smile, darting eyes, uneven natural light.
+Deeply aged face, serene peaceful smile, closed eyes, warm gentle light.
+Sharp facial features, cold unemotional stare, pale skin, high key lighting.
+Bright colorful face paint, ecstatic wide laugh, vibrant energetic lighting.
+Rough textured scars, intense determined glare, clenched teeth, moody shadows.
+Soft flawless skin, gentle melancholic gaze, subtle pout, overcast soft light.
+Deep brown complexion, bright joyous smile, sparkling eyes, warm afternoon sun.
+Heavy hooded eyes, sleepy bored expression, relaxed lips, dim ambient light.
+Bold red lipstick, sharp winged liner, elegant neutral face, studio lighting.
+Sun-kissed freckles, relaxed content smile, closed eyes, bright direct sunlight.
+Deeply wrinkled cheeks, wise knowing gaze, gentle smile, soft cinematic light.
+Oily sweaty face, panicked fearful stare, open mouth, harsh emergency lighting.
+Flawless porcelain skin, innocent wide-eyed stare, soft pink lips, diffused light.
+Sharp intense cheekbones, angry aggressive glare, narrowed eyes, high contrast lighting.
+Subtle rosy cheeks, bright clear eyes, warm welcoming smile, soft daylight.
+Deep laugh lines, crinkled eyes, joyful expression, bright studio lighting.
+Heavy dark eyeliner, pale skin, stoic serious stare, dramatic split lighting.
+Freckled nose bridge, wide surprised eyes, open mouth, flat even light.
+Deeply wrinkled forehead, angry scowl, flared nostrils, harsh overhead shadow.
+Glossy pink lips, subtle highlight, gentle shy smile, soft diffused glow.
+Weathered rough skin, deep crow's feet, warm knowing smile, bright outdoor sun.
+Pale matte skin, arrogant smirk, arched eyebrow, moody low-key lighting.
+Bright green eyes, wide gasp, fearful expression, flat front lighting.
+Sparkling hazel eyes, ecstatic open-mouth laugh, deep dimples, studio strobe.
+Oily shiny skin, flushed red cheeks, stressed panicked stare, harsh red gel light.
+Perfectly smooth skin, neutral evaluating stare, sharp jawline, soft ring light.
+Tear-stained cheeks, red puffy eyes, quivering lower lip, dim melancholic lighting.
+Sun-damaged skin, peeling nose, squinting tired eyes, blazing desert sunlight.
+Heavy contouring makeup, full pouty lips, confident sultry glare, butterfly lighting.
+Deeply set dark eyes, prominent brow ridge, stoic neutral face, split lighting.
+Soft baby-like skin, chubby cheeks, innocent wide-eyed stare, gentle window light.
+Sharp thin lips, cold calculating squint, pale complexion, high-contrast lighting.
+Warm olive skin, subtle stubble, relaxed content smile, golden hour backlight.
+Glittering dramatic eyeshadow, vibrant colorful makeup, joyful expression, club lighting.
+Deep burn scar on left cheek, tight clenched jaw, intense aggressive glare, shadows.
+Flawless glass skin, elegant gentle smile, relaxed eyelids, soft ambient glow.
+Rough textured pores, heavy dark eye bags, sighing exhausted mouth, dim light.
+Bright neon face paint, ecstatic energetic expression, wide eyes, colorful strobe.
+Deeply creased smile lines, wise gentle eyes, subtle smirk, warm rim light.
+Sweat-drenched forehead, flared nostrils, fearful wide stare, harsh under-lighting.
+Subtle natural makeup, bright awake eyes, cheerful grin, even studio softbox.
+Aged spotted skin, thin lips, peaceful closed-eye smile, warm morning sunlight.
+Thick winged eyeliner, dark matte lipstick, rebellious sneer, moody colored lighting.
+Asymmetrical smile, one raised eyebrow, clear bright skin, dramatic split light.
+Teary glassy eyes, subtle melancholic frown, pale complexion, cool window light.
+Deep cheek dimples, wide ecstatic laugh, bright clear eyes, flat studio lighting.
+Rough weathered cheeks, deep squinting gaze, stoic mouth, harsh direct sunlight.
+Perfectly arched brows, sharp evaluating stare, tight lips, bright ring light.
+Tear-filled eyes, trembling lower lip, deep sad frown, cool soft lighting.
+Warm brown skin, bright hazel eyes, infectious loud laugh, sunny lighting.
+Heterochromia eyes one blue one brown, subtle warm smile, soft natural lighting.
+Deep cleft chin, thick unibrow, serious intense glare, harsh top-down light.
+Albino skin, white eyelashes, pale pink lips, neutral expression, diffused softbox.
+Heavy red acne breakouts, oily forehead, anxious wide eyes, fluorescent light.
+Large birthmark across left cheek, confident smirk, bright hazel eyes, golden hour.
+Gap-toothed smile, crinkled happy eyes, rosy flushed cheeks, bright outdoor sun.
+Prominent cheekbones, sharp jawline, cold evaluating stare, dramatic split lighting.
+Thick beard stubble, chapped dry lips, exhausted drooping eyes, dim street light.
+Heavy dark circles under eyes, pale sickly skin, weak subtle smile, hospital lighting.
+Vibrant rainbow eyeshadow, glossy red lips, ecstatic open-mouth laugh, club strobe.
+Deeply lined aged face, toothless warm grin, sparkling wise eyes, soft ambient glow.
+Smooth glass skin, perfectly symmetrical features, elegant calm stare, high key lighting.
+Teary bloodshot eyes, trembling chin, devastating sad frown, cold bluish moonlight.
+Heavy hooded eyes, pale matte skin, bored sighing expression, dim room light.
+Vibrant glitter tears, glossy pink lips, ecstatic energetic smile, colorful neon light.
+Rough acne-scarred skin, intense aggressive stare, flared nostrils, harsh under-lighting.
+Soft peach fuzz, chubby round cheeks, innocent wide-eyed curiosity, gentle backlighting.
+Sun-kissed tanned skin, relaxed beachy smile, squinting happy eyes, bright direct sun.
+Sharp pointed nose, intense fiery glare, pursed angry lips, shadowy low-key light.
+Heavy dramatic eyeliner, pale gothic makeup, rebellious sneer, moody purple gel light.
+Deep cheek dimples, wide ecstatic laugh, crinkled happy eyes, flat even studio light.
+Rough weathered skin, deep squinting gaze, wise gentle smile, harsh desert sunlight.
+Smudged mascara, tear-stained face, sad distressed expression, dim moody lighting.
+Perfectly arched brows, sharp evaluating stare, tight neutral lips, bright ring light.
+Warm olive complexion, bright inviting smile, crinkled happy eyes, golden hour.
+Deep acne hyperpigmentation, neutral confident stare, dark eyes, soft studio lighting.
+Soft rosy tint, wide amazed eyes, slightly open mouth, magical soft glow.
+Heavy hooded eyelids, sleepy bored expression, relaxed lips, dim ambient light.
+Bold red lipstick, sharp winged liner, elegant neutral face, flat bright lighting.
+Sun-damaged skin, deep wrinkles, hearty loud laugh, bright outdoor light.
+Smooth flawless complexion, subtle knowing smirk, narrowed eyes, side lighting.
+Deep set dark eyes, fearful wide stare, pale drawn face, heavy shadows.
+Bright pink blush, cute playful expression, winking eye, even front lighting.
+Thick prominent brow ridge, serious stoic gaze, rough skin, dramatic lighting.
+Tear-streaked makeup, devastated sobbing expression, squeezed eyes, dim lighting.
+Radiant dark skin, stunning white smile, elegant calm expression, soft softbox.
+Deep forehead lines, stressed panicked expression, wide eyes, harsh top light.
+Glossy nude lips, smoky eye makeup, sultry confident stare, warm ring light.
+Freckled pale skin, subtle nervous smile, darting eyes, uneven natural light.
+Deeply aged face, serene peaceful sleep, closed eyes, warm gentle ambient light.
+Sharp facial features, cold unemotional stare, pale complexion, high key lighting.
+Rough textured pores, determined intense glare, clenched teeth, moody dramatic shadows.
+Soft flawless skin, gentle melancholic gaze, subtle pout, overcast soft light.
+Deep brown complexion, bright joyous smile, sparkling eyes, warm afternoon sun.
+Heavy drooping cheeks, bored expression, half-open eyes, dull grey lighting.
+Bold dark lipstick, sharp winged liner, elegant neutral face, flat bright lighting.
+Sun-kissed freckles, relaxed content smile, closed eyes, bright direct sunlight.
+Deeply wrinkled cheeks, wise knowing gaze, gentle smile, soft cinematic light.
+Oily sweaty face, panicked fearful stare, open mouth, harsh emergency lighting.
+Flawless porcelain skin, innocent wide-eyed stare, soft pink lips, diffused light.
+Sharp intense cheekbones, angry aggressive glare, narrowed eyes, high contrast lighting.
+Subtle rosy cheeks, bright clear eyes, warm welcoming smile, soft daylight.
+Deep laugh lines, crinkled eyes, joyful expression, bright studio lighting.
+Heavy dark eyeliner, pale skin, stoic serious stare, dramatic split lighting.
+Freckled nose bridge, wide surprised eyes, open mouth, flat even light.
+Deeply wrinkled forehead, angry scowl, flared nostrils, harsh overhead shadow.
+Glossy pink lips, subtle highlight, gentle shy smile, soft diffused glow.
+Weathered rough skin, deep crow's feet, warm knowing smile, bright outdoor sun.
+Pale matte skin, arrogant smirk, arched eyebrow, moody low-key lighting.
+Bright green eyes, wide gasp, fearful expression, flat front lighting.
+Sparkling hazel eyes, ecstatic open-mouth laugh, deep dimples, studio strobe.
+Oily shiny skin, flushed red cheeks, stressed panicked stare, harsh red gel light.
+Perfectly smooth skin, neutral evaluating stare, sharp jawline, soft ring light.
+Tear-stained cheeks, red puffy eyes, quivering lower lip, dim melancholic lighting.
+Sun-damaged skin, peeling nose, squinting tired eyes, blazing desert sunlight.
+Heavy contouring makeup, full pouty lips, confident sultry glare, butterfly lighting.
+Deeply set dark eyes, prominent brow ridge, stoic neutral face, split lighting.
+Soft baby-like skin, chubby cheeks, innocent wide-eyed stare, gentle window light.
+Sharp thin lips, cold calculating squint, pale complexion, high-contrast lighting.
+Warm olive skin, subtle stubble, relaxed content smile, golden hour backlight.
+Glittering dramatic eyeshadow, vibrant colorful makeup, joyful expression, club lighting.
+Deep burn scar on left cheek, tight clenched jaw, intense aggressive glare, shadows.
+Flawless glass skin, elegant gentle smile, relaxed eyelids, soft ambient glow.
+Rough textured pores, heavy dark eye bags, sighing exhausted mouth, dim light.
+Bright neon face paint, ecstatic energetic expression, wide eyes, colorful strobe.
+Deeply creased smile lines, wise gentle eyes, subtle smirk, warm rim light.
+Sweat-drenched forehead, flared nostrils, fearful wide stare, harsh under-lighting.
+Subtle natural makeup, bright awake eyes, cheerful grin, even studio softbox.
+Aged spotted skin, thin lips, peaceful closed-eye smile, warm morning sunlight.
+Thick winged eyeliner, dark matte lipstick, rebellious sneer, moody colored lighting.
+Asymmetrical smile, one raised eyebrow, clear bright skin, dramatic split light.
+Teary glassy eyes, subtle melancholic frown, pale complexion, cool window light.
+Deep cheek dimples, wide ecstatic laugh, bright clear eyes, flat studio lighting.
+Rough weathered cheeks, deep squinting gaze, stoic mouth, harsh direct sunlight.
+Perfectly arched brows, sharp evaluating stare, tight lips, bright ring light.
+Tear-filled eyes, trembling lower lip, deep sad frown, cool soft lighting.
+Warm brown skin, bright hazel eyes, infectious loud laugh, sunny lighting.
+Deep acne hyperpigmentation, neutral confident stare, dark eyes, studio lighting.
+Soft rosy tint, wide amazed eyes, slightly open mouth, magical soft glow.
+Heavy dark makeup, gothic style, brooding angry stare, moody low lighting.
+Sun-damaged skin, deep wrinkles, hearty loud laugh, bright outdoor light.
+Smooth flawless complexion, subtle knowing smirk, narrowed eyes, side lighting.
+Deep set dark eyes, fearful wide stare, pale drawn face, heavy shadows.
+Bright pink blush, cute playful expression, winking eye, even front lighting.
+Thick prominent brow ridge, serious stoic gaze, rough skin, dramatic lighting.
+Tear-streaked makeup, devastated sobbing expression, squeezed eyes, dim lighting.
+Radiant dark skin, stunning white smile, elegant calm expression, soft softbox.
+Deep forehead lines, stressed panicked expression, wide eyes, harsh top light.
+Glossy nude lips, smoky eye makeup, sultry confident stare, warm ring light.
+Freckled pale skin, subtle nervous smile, darting eyes, uneven natural light.
+Deeply aged face, serene peaceful smile, closed eyes, warm gentle light.
+Sharp facial features, cold unemotional stare, pale skin, high key lighting.
+Bright colorful face paint, ecstatic wide laugh, vibrant energetic lighting.
+Rough textured scars, intense determined glare, clenched teeth, moody shadows.
+Soft flawless skin, gentle melancholic gaze, subtle pout, overcast soft light.
+Deep brown complexion, bright joyous smile, sparkling eyes, warm afternoon sun.
+Heavy hooded eyes, sleepy bored expression, relaxed lips, dim ambient light.
+Bold red lipstick, sharp winged liner, elegant neutral face, studio lighting.
+Sun-kissed freckles, relaxed content smile, closed eyes, bright direct sunlight.
+Deeply wrinkled cheeks, wise knowing gaze, gentle smile, soft cinematic light.
+Oily sweaty face, panicked fearful stare, open mouth, harsh emergency lighting.
+Flawless porcelain skin, innocent wide-eyed stare, soft pink lips, diffused light.
+Sharp intense cheekbones, angry aggressive glare, narrowed eyes, high contrast lighting.
+Subtle rosy cheeks, bright clear eyes, warm welcoming smile, soft daylight.
+Deep laugh lines, crinkled eyes, joyful expression, bright studio lighting.
+Heavy dark eyeliner, pale skin, stoic serious stare, dramatic split lighting.
+Freckled nose bridge, wide surprised eyes, open mouth, flat even light.
+Deeply wrinkled forehead, angry scowl, flared nostrils, harsh overhead shadow.
+Glossy pink lips, subtle highlight, gentle shy smile, soft diffused glow.
+Weathered rough skin, deep crow's feet, warm knowing smile, bright outdoor sun.
+Pale matte skin, arrogant smirk, arched eyebrow, moody low-key lighting.
+Bright green eyes, wide gasp, fearful expression, flat front lighting.
+Sparkling hazel eyes, ecstatic open-mouth laugh, deep dimples, studio strobe.
+Oily shiny skin, flushed red cheeks, stressed panicked stare, harsh red gel light.
+Perfectly smooth skin, neutral evaluating stare, sharp jawline, soft ring light.
+Tear-stained cheeks, red puffy eyes, quivering lower lip, dim melancholic lighting.
+Sun-damaged skin, peeling nose, squinting tired eyes, blazing desert sunlight.
+Heavy contouring makeup, full pouty lips, confident sultry glare, butterfly lighting.
+Deeply set dark eyes, prominent brow ridge, stoic neutral face, split lighting.
+Soft baby-like skin, chubby cheeks, innocent wide-eyed stare, gentle window light.
+Sharp thin lips, cold calculating squint, pale complexion, high-contrast lighting.
+Warm olive skin, subtle stubble, relaxed content smile, golden hour backlight.
+Glittering dramatic eyeshadow, vibrant colorful makeup, joyful expression, club lighting.
+Deep burn scar on left cheek, tight clenched jaw, intense aggressive glare, shadows.
+Flawless glass skin, elegant gentle smile, relaxed eyelids, soft ambient glow.
+Rough textured pores, heavy dark eye bags, sighing exhausted mouth, dim light.
+Bright neon face paint, ecstatic energetic expression, wide eyes, colorful strobe.
+Deeply creased smile lines, wise gentle eyes, subtle smirk, warm rim light.
+Sweat-drenched forehead, flared nostrils, fearful wide stare, harsh under-lighting.
+Subtle natural makeup, bright awake eyes, cheerful grin, even studio softbox.
+Aged spotted skin, thin lips, peaceful closed-eye smile, warm morning sunlight.
+Thick winged eyeliner, dark matte lipstick, rebellious sneer, moody colored lighting.
+Asymmetrical smile, one raised eyebrow, clear bright skin, dramatic split light.
+Teary glassy eyes, subtle melancholic frown, pale complexion, cool window light.
+Deep cheek dimples, wide ecstatic laugh, bright clear eyes, flat studio lighting.
+Rough weathered cheeks, deep squinting gaze, stoic mouth, harsh direct sunlight.
+Deep nasolabial folds, rosacea on cheeks, warm friendly smile, soft morning sunlight.
+Sharp jawline, subtle stubble, intense focused glare, dramatic Rembrandt lighting.
+Flawless pale skin, glossy red lips, arrogant raised eyebrow, stark white studio light.
+Heavy dark eye bags, exhausted expression, pale clammy skin, flickering fluorescent light.
+Thick bushy eyebrows, deep forehead wrinkles, angry scowl, harsh overhead shadow.
+Sun-damaged skin with sunspots, squinting tired eyes, dry lips, blazing desert sun.
+Radiant dark skin, stunning white smile, sparkling happy eyes, golden hour backlight.
+Tear-streaked messy makeup, devastated sad frown, quivering lip, cool blue moonlight.
+Smooth glass skin, perfect symmetrical features, calm serene gaze, diffused softbox.
+Bright neon face paint, wide shocked gasp, vibrant energetic expression, colorful strobe.
+Deep acne scars, oily forehead, panicked fearful stare, harsh red emergency light.
+Soft peach fuzz, chubby round cheeks, innocent wide-eyed curiosity, gentle window light.
+Prominent cheekbones, hollowed cheeks, stoic unemotional face, sharp split lighting.
+Heavy hooded eyes, pale matte skin, bored sighing expression, dim ambient room light.
+Vibrant glitter tears, glossy pink lips, ecstatic open-mouth laugh, neon club light.
+Rough textured pores, determined intense glare, clenched teeth, moody dramatic shadows.
+Deep cheek dimples, sparkling hazel eyes, playful subtle wink, bright ring light.
+Aged papery skin, deep crow's feet, wise comforting smile, warm morning glow.
+Intense fiery glare, narrowed eyes, tight pursed lips, cinematic high-contrast lighting.
+Pale translucent skin, prominent blue veins, fearful wide stare, cold flat light.
+Subtle rosy blush, shy averted gaze, gentle sweet smile, magical soft glow.
+Heavy dramatic contouring, sharp evaluating stare, tight lips, studio rim lighting.
+Glossy nude lips, sultry confident smirk, relaxed heavy eyelids, warm golden light.
+Freckled pale skin, nervous darting eyes, subtle anxious smile, uneven natural light.
+Deeply aged face, serene peaceful sleep, closed eyes, warm gentle ambient light.
+Sharp facial features, cold unemotional stare, pale complexion, high key lighting.
+Soft flawless skin, gentle melancholic gaze, subtle pout, overcast soft light.
+Deep brown complexion, bright joyous smile, sparkling eyes, warm afternoon sun.
+Heavy drooping cheeks, bored expression, half-open eyes, dull grey lighting.
+Bold dark lipstick, sharp winged liner, elegant neutral face, flat bright lighting.
+Sun-kissed freckles, relaxed content smile, closed eyes, bright direct sunlight.
+Deeply wrinkled cheeks, wise knowing gaze, gentle smile, soft cinematic light.
+Oily sweaty face, panicked fearful stare, open mouth, harsh under-lighting.
+Flawless porcelain skin, innocent wide-eyed stare, soft pink lips, diffused light.
+Sharp intense cheekbones, angry aggressive glare, narrowed eyes, high contrast lighting.
+Subtle rosy cheeks, bright clear eyes, warm welcoming smile, soft daylight.
+Deep laugh lines, crinkled eyes, joyful expression, bright studio lighting.
+Heavy dark eyeliner, pale skin, stoic serious stare, dramatic split lighting.
+Freckled nose bridge, wide surprised eyes, open mouth, flat even light.
+Deeply wrinkled forehead, angry scowl, flared nostrils, harsh overhead shadow.
+Glossy pink lips, subtle highlight, gentle shy smile, soft diffused glow.
+Weathered rough skin, deep crow's feet, warm knowing smile, bright outdoor sun.
+Pale matte skin, arrogant smirk, arched eyebrow, moody low-key lighting.
+Bright green eyes, wide gasp, fearful expression, flat front lighting.
+Sparkling hazel eyes, ecstatic open-mouth laugh, deep dimples, studio strobe.
+Oily shiny skin, flushed red cheeks, stressed panicked stare, harsh red gel light.
+Perfectly smooth skin, neutral evaluating stare, sharp jawline, soft ring light.
+Tear-stained cheeks, red puffy eyes, quivering lower lip, dim melancholic lighting.
+Sun-damaged skin, peeling nose, squinting tired eyes, blazing desert sunlight.
+Heavy contouring makeup, full pouty lips, confident sultry glare, butterfly lighting.
+Deeply set dark eyes, prominent brow ridge, stoic neutral face, split lighting.
+Soft baby-like skin, chubby cheeks, innocent wide-eyed stare, gentle window light.
+Sharp thin lips, cold calculating squint, pale complexion, high-contrast lighting.
+Warm olive skin, subtle stubble, relaxed content smile, golden hour backlight.
+Glittering dramatic eyeshadow, vibrant colorful makeup, joyful expression, club lighting.
+Deep burn scar on left cheek, tight clenched jaw, intense aggressive glare, shadows.
+Flawless glass skin, elegant gentle smile, relaxed eyelids, soft ambient glow.
+Rough textured pores, heavy dark eye bags, sighing exhausted mouth, dim light.
+Bright neon face paint, ecstatic energetic expression, wide eyes, colorful strobe.
+Deeply creased smile lines, wise gentle eyes, subtle smirk, warm rim light.
+Sweat-drenched forehead, flared nostrils, fearful wide stare, harsh under-lighting.
+Subtle natural makeup, bright awake eyes, cheerful grin, even studio softbox.
+Aged spotted skin, thin lips, peaceful closed-eye smile, warm morning sunlight.
+Thick winged eyeliner, dark matte lipstick, rebellious sneer, moody colored lighting.
+Asymmetrical smile, one raised eyebrow, clear bright skin, dramatic split light.
+Teary glassy eyes, subtle melancholic frown, pale complexion, cool window light.
+Deep cheek dimples, wide ecstatic laugh, bright clear eyes, flat studio lighting.
+Rough weathered cheeks, deep squinting gaze, stoic mouth, harsh direct sunlight.
+Perfectly arched brows, sharp evaluating stare, tight lips, bright ring light.
+Tear-filled eyes, trembling lower lip, deep sad frown, cool soft lighting.
+Warm brown skin, bright hazel eyes, infectious loud laugh, sunny lighting.
+Deep acne hyperpigmentation, neutral confident stare, dark eyes, studio lighting.
+Soft rosy tint, wide amazed eyes, slightly open mouth, magical soft glow.
+Heavy dark makeup, gothic style, brooding angry stare, moody low lighting.
+Sun-damaged skin, deep wrinkles, hearty loud laugh, bright outdoor light.
+Smooth flawless complexion, subtle knowing smirk, narrowed eyes, side lighting.
+Deep set dark eyes, fearful wide stare, pale drawn face, heavy shadows.
+Bright pink blush, cute playful expression, winking eye, even front lighting.
+Thick prominent brow ridge, serious stoic gaze, rough skin, dramatic lighting.
+Tear-streaked makeup, devastated sobbing expression, squeezed eyes, dim lighting.
+Radiant dark skin, stunning white smile, elegant calm expression, soft softbox.
+Deep forehead lines, stressed panicked expression, wide eyes, harsh top light.
+Glossy nude lips, smoky eye makeup, sultry confident stare, warm ring light.
+Freckled pale skin, subtle nervous smile, darting eyes, uneven natural light.
+Deeply aged face, serene peaceful smile, closed eyes, warm gentle light.
+Sharp facial features, cold unemotional stare, pale skin, high key lighting.
+Bright colorful face paint, ecstatic wide laugh, vibrant energetic lighting.
+Rough textured scars, intense determined glare, clenched teeth, moody shadows.
+Soft flawless skin, gentle melancholic gaze, subtle pout, overcast soft light.
+Deep brown complexion, bright joyous smile, sparkling eyes, warm afternoon sun.
+Heavy hooded eyes, sleepy bored expression, relaxed lips, dim ambient light.
+Bold red lipstick, sharp winged liner, elegant neutral face, studio lighting.
+Sun-kissed freckles, relaxed content smile, closed eyes, bright direct sunlight.
+Deeply wrinkled cheeks, wise knowing gaze, gentle smile, soft cinematic light.
+Oily sweaty face, panicked fearful stare, open mouth, harsh emergency lighting.
+Flawless porcelain skin, innocent wide-eyed stare, soft pink lips, diffused light.
+Sharp intense cheekbones, angry aggressive glare, narrowed eyes, high contrast lighting.
+Subtle rosy cheeks, bright clear eyes, warm welcoming smile, soft daylight.
+Deep laugh lines, crinkled eyes, joyful expression, bright studio lighting.
+Heavy dark eyeliner, pale skin, stoic serious stare, dramatic split lighting.
+Freckled nose bridge, wide surprised eyes, open mouth, flat even light.
+Deeply wrinkled forehead, angry scowl, flared nostrils, harsh overhead shadow.
+Glossy pink lips, subtle highlight, gentle shy smile, soft diffused glow.
+Weathered rough skin, deep crow's feet, warm knowing smile, bright outdoor sun.
+Pale matte skin, arrogant smirk, arched eyebrow, moody low-key lighting.
+Bright green eyes, wide gasp, fearful expression, flat front lighting.
+Sparkling hazel eyes, ecstatic open-mouth laugh, deep dimples, studio strobe.
+Oily shiny skin, flushed red cheeks, stressed panicked stare, harsh red gel light.
+Perfectly smooth skin, neutral evaluating stare, sharp jawline, soft ring light.
+Tear-stained cheeks, red puffy eyes, quivering lower lip, dim melancholic lighting.
+Sun-damaged skin, peeling nose, squinting tired eyes, blazing desert sunlight.
+Heavy contouring makeup, full pouty lips, confident sultry glare, butterfly lighting.
+Deeply set dark eyes, prominent brow ridge, stoic neutral face, split lighting.
+Soft baby-like skin, chubby cheeks, innocent wide-eyed stare, gentle window light.
+Sharp thin lips, cold calculating squint, pale complexion, high-contrast lighting.
+Warm olive skin, subtle stubble, relaxed content smile, golden hour backlight.
+Glittering dramatic eyeshadow, vibrant colorful makeup, joyful expression, club lighting.
+Deep burn scar on left cheek, tight clenched jaw, intense aggressive glare, shadows.
+Flawless glass skin, elegant gentle smile, relaxed eyelids, soft ambient glow.
+Rough textured pores, heavy dark eye bags, sighing exhausted mouth, dim light.
+Bright neon face paint, ecstatic energetic expression, wide eyes, colorful strobe.
+Deeply creased smile lines, wise gentle eyes, subtle smirk, warm rim light.
+Sweat-drenched forehead, flared nostrils, fearful wide stare, harsh under-lighting.
+Subtle natural makeup, bright awake eyes, cheerful grin, even studio softbox.
+Aged spotted skin, thin lips, peaceful closed-eye smile, warm morning sunlight.
+Thick winged eyeliner, dark matte lipstick, rebellious sneer, moody colored lighting.
+Asymmetrical smile, one raised eyebrow, clear bright skin, dramatic split light.
+Teary glassy eyes, subtle melancholic frown, pale complexion, cool window light.
+Deep cheek dimples, wide ecstatic laugh, bright clear eyes, flat studio lighting.
+Rough weathered cheeks, deep squinting gaze, stoic mouth, harsh direct sunlight.
+Deep acne scarring, heavy square jawline, skeptical raised eyebrow, harsh fluorescent lighting.
+Soft peach complexion, subtle lip gloss, wide innocent eyes, gentle morning sunlight.
+Thick unibrow, prominent nose bridge, intense aggressive glare, dramatic split lighting.
+Sun-bleached eyebrows, deeply tanned skin, relaxed beachy smile, bright direct sun.
+Heavy dark under-eye circles, pale sickly skin, exhausted sigh, dim ambient room light.
+Vibrant yellow eyeshadow, glossy red lips, ecstatic open-mouth laugh, colorful club strobe.
+Deeply lined aged face, toothless warm grin, sparkling wise eyes, soft ambient glow.
+Smooth glass skin, perfect symmetrical features, elegant calm stare, high key lighting.
+Teary bloodshot eyes, trembling chin, devastating sad frown, cold bluish moonlight.
+Heavy hooded eyes, pale matte skin, bored sighing expression, dim room light.
+Vibrant glitter tears, glossy pink lips, ecstatic energetic smile, colorful neon light.
+Rough acne-scarred skin, intense aggressive stare, flared nostrils, harsh under-lighting.
+Soft peach fuzz, chubby round cheeks, innocent wide-eyed curiosity, gentle backlighting.
+Sun-kissed tanned skin, relaxed beachy smile, squinting happy eyes, bright direct sun.
+Sharp pointed nose, intense fiery glare, pursed angry lips, shadowy low-key light.
+Heavy dramatic eyeliner, pale gothic makeup, rebellious sneer, moody purple gel light.
+Deep cheek dimples, wide ecstatic laugh, crinkled happy eyes, flat even studio light.
+Rough weathered skin, deep squinting gaze, wise gentle smile, harsh desert sunlight.
+Smudged mascara, tear-stained face, sad distressed expression, dim moody lighting.
+Perfectly arched brows, sharp evaluating stare, tight neutral lips, bright ring light.
+Warm olive complexion, bright inviting smile, crinkled happy eyes, golden hour.
+Deep acne hyperpigmentation, neutral confident stare, dark eyes, soft studio lighting.
+Soft rosy tint, wide amazed eyes, slightly open mouth, magical soft glow.
+Heavy hooded eyelids, sleepy bored expression, relaxed lips, dim ambient light.
+Bold red lipstick, sharp winged liner, elegant neutral face, flat bright lighting.
+Sun-damaged skin, deep wrinkles, hearty loud laugh, bright outdoor light.
+Smooth flawless complexion, subtle knowing smirk, narrowed eyes, side lighting.
+Deep set dark eyes, fearful wide stare, pale drawn face, heavy shadows.
+Bright pink blush, cute playful expression, winking eye, even front lighting.
+Thick prominent brow ridge, serious stoic gaze, rough skin, dramatic lighting.
+Tear-streaked makeup, devastated sobbing expression, squeezed eyes, dim lighting.
+Radiant dark skin, stunning white smile, elegant calm expression, soft softbox.
+Deep forehead lines, stressed panicked expression, wide eyes, harsh top light.
+Glossy nude lips, smoky eye makeup, sultry confident stare, warm ring light.
+Freckled pale skin, subtle nervous smile, darting eyes, uneven natural light.
+Deeply aged face, serene peaceful sleep, closed eyes, warm gentle ambient light.
+Sharp facial features, cold unemotional stare, pale complexion, high key lighting.
+Rough textured pores, determined intense glare, clenched teeth, moody dramatic shadows.
+Soft flawless skin, gentle melancholic gaze, subtle pout, overcast soft light.
+Deep brown complexion, bright joyous smile, sparkling eyes, warm afternoon sun.
+Heavy drooping cheeks, bored expression, half-open eyes, dull grey lighting.
+Bold dark lipstick, sharp winged liner, elegant neutral face, flat bright lighting.
+Sun-kissed freckles, relaxed content smile, closed eyes, bright direct sunlight.
+Deeply wrinkled cheeks, wise knowing gaze, gentle smile, soft cinematic light.
+Oily sweaty face, panicked fearful stare, open mouth, harsh emergency lighting.
+Flawless porcelain skin, innocent wide-eyed stare, soft pink lips, diffused light.
+Sharp intense cheekbones, angry aggressive glare, narrowed eyes, high contrast lighting.
+Subtle nose piercing, bright clear eyes, warm welcoming smile, soft daylight.
+Deep laugh lines, crinkled eyes, joyful expression, bright studio lighting.
+Heavy dark eyeliner, pale skin, stoic serious stare, dramatic split lighting.
+Freckled nose bridge, wide surprised eyes, open mouth, flat even light.
+Deeply wrinkled forehead, angry scowl, flared nostrils, harsh overhead shadow.
+Glossy pink lips, subtle highlight, gentle shy smile, soft diffused glow.
+Weathered rough skin, deep crow's feet, warm knowing smile, bright outdoor sun.
+Pale matte skin, arrogant smirk, arched eyebrow, moody low-key lighting.
+Bright green eyes, wide gasp, fearful expression, flat front lighting.
+Sparkling hazel eyes, ecstatic open-mouth laugh, deep dimples, studio strobe.
+Oily shiny skin, flushed red cheeks, stressed panicked stare, harsh red gel light.
+Perfectly smooth skin, neutral evaluating stare, sharp jawline, soft ring light.
+Tear-stained cheeks, red puffy eyes, quivering lower lip, dim melancholic lighting.
+Sun-damaged skin, peeling nose, squinting tired eyes, blazing desert sunlight.
+Heavy contouring makeup, full pouty lips, confident sultry glare, butterfly lighting.
+Deeply set dark eyes, prominent brow ridge, stoic neutral face, split lighting.
+Soft baby-like skin, chubby cheeks, innocent wide-eyed stare, gentle window light.
+Sharp thin lips, cold calculating squint, pale complexion, high-contrast lighting.
+Warm olive skin, subtle stubble, relaxed content smile, golden hour backlight.
+Glittering dramatic eyeshadow, vibrant colorful makeup, joyful expression, club lighting.
+Deep burn scar on left cheek, tight clenched jaw, intense aggressive glare, shadows.
+Flawless glass skin, elegant gentle smile, relaxed eyelids, soft ambient glow.
+Rough textured pores, heavy dark eye bags, sighing exhausted mouth, dim light.
+Bright neon face paint, ecstatic energetic expression, wide eyes, colorful strobe.
+Deeply creased smile lines, wise gentle eyes, subtle smirk, warm rim light.
+Sweat-drenched forehead, flared nostrils, fearful wide stare, harsh under-lighting.
+Subtle natural makeup, bright awake eyes, cheerful grin, even studio softbox.
+Aged spotted skin, thin lips, peaceful closed-eye smile, warm morning sunlight.
+Thick winged eyeliner, dark matte lipstick, rebellious sneer, moody colored lighting.
+Asymmetrical smile, one raised eyebrow, clear bright skin, dramatic split light.
+Teary glassy eyes, subtle melancholic frown, pale complexion, cool window light.
+Deep cheek dimples, wide ecstatic laugh, bright clear eyes, flat studio lighting.
+Rough weathered cheeks, deep squinting gaze, stoic mouth, harsh direct sunlight.
+Perfectly arched brows, sharp evaluating stare, tight lips, bright ring light.
+Tear-filled eyes, trembling lower lip, deep sad frown, cool soft lighting.
+Warm brown skin, bright hazel eyes, infectious loud laugh, sunny lighting.
+Deep acne hyperpigmentation, neutral confident stare, dark eyes, studio lighting.
+Soft rosy tint, wide amazed eyes, slightly open mouth, magical soft glow.
+Heavy dark makeup, gothic style, brooding angry stare, moody low lighting.
+Sun-damaged skin, deep wrinkles, hearty loud laugh, bright outdoor light.
+Smooth flawless complexion, subtle knowing smirk, narrowed eyes, side lighting.
+Deep set dark eyes, fearful wide stare, pale drawn face, heavy shadows.
+Bright pink blush, cute playful expression, winking eye, even front lighting.
+Thick prominent brow ridge, serious stoic gaze, rough skin, dramatic lighting.
+Tear-streaked makeup, devastated sobbing expression, squeezed eyes, dim lighting.
+Radiant dark skin, stunning white smile, elegant calm expression, soft softbox.
+Deep forehead lines, stressed panicked expression, wide eyes, harsh top light.
+Glossy nude lips, smoky eye makeup, sultry confident stare, warm ring light.
+Freckled pale skin, subtle nervous smile, darting eyes, uneven natural light.
+Deeply aged face, serene peaceful smile, closed eyes, warm gentle light.
+Sharp facial features, cold unemotional stare, pale skin, high key lighting.
+Bright colorful face paint, ecstatic wide laugh, vibrant energetic lighting.
+Rough textured scars, intense determined glare, clenched teeth, moody shadows.
+Soft flawless skin, gentle melancholic gaze, subtle pout, overcast soft light.
+Deep brown complexion, bright joyous smile, sparkling eyes, warm afternoon sun.
+Heavy hooded eyes, sleepy bored expression, relaxed lips, dim ambient light.
+Bold red lipstick, sharp winged liner, elegant neutral face, studio lighting.
+Sun-kissed freckles, relaxed content smile, closed eyes, bright direct sunlight.
+Deeply wrinkled cheeks, wise knowing gaze, gentle smile, soft cinematic light.
+Oily sweaty face, panicked fearful stare, open mouth, harsh emergency lighting.
+Flawless porcelain skin, innocent wide-eyed stare, soft pink lips, diffused light.
+Sharp intense cheekbones, angry aggressive glare, narrowed eyes, high contrast lighting.
+Subtle rosy cheeks, bright clear eyes, warm welcoming smile, soft daylight.
+Deep laugh lines, crinkled eyes, joyful expression, bright studio lighting.
+Heavy dark eyeliner, pale skin, stoic serious stare, dramatic split lighting.
+Freckled nose bridge, wide surprised eyes, open mouth, flat even light.
+Deeply wrinkled forehead, angry scowl, flared nostrils, harsh overhead shadow.
+Glossy pink lips, subtle highlight, gentle shy smile, soft diffused glow.
+Weathered rough skin, deep crow's feet, warm knowing smile, bright outdoor sun.
+Pale matte skin, arrogant smirk, arched eyebrow, moody low-key lighting.
+Bright green eyes, wide gasp, fearful expression, flat front lighting.
+Sparkling hazel eyes, ecstatic open-mouth laugh, deep dimples, studio strobe.
+Oily shiny skin, flushed red cheeks, stressed panicked stare, harsh red gel light.
+Perfectly smooth skin, neutral evaluating stare, sharp jawline, soft ring light.
+Tear-stained cheeks, red puffy eyes, quivering lower lip, dim melancholic lighting.
+Sun-damaged skin, peeling nose, squinting tired eyes, blazing desert sunlight.
+Heavy contouring makeup, full pouty lips, confident sultry glare, butterfly lighting.
+Deeply set dark eyes, prominent brow ridge, stoic neutral face, split lighting.
+Soft baby-like skin, chubby cheeks, innocent wide-eyed stare, gentle window light.
+Sharp thin lips, cold calculating squint, pale complexion, high-contrast lighting.
+Warm olive skin, subtle stubble, relaxed content smile, golden hour backlight.
+Glittering dramatic eyeshadow, vibrant colorful makeup, joyful expression, club lighting.
+Deep burn scar on left cheek, tight clenched jaw, intense aggressive glare, shadows.
+Flawless glass skin, elegant gentle smile, relaxed eyelids, soft ambient glow.
+Rough textured pores, heavy dark eye bags, sighing exhausted mouth, dim light.
+Bright neon face paint, ecstatic energetic expression, wide eyes, colorful strobe.
+Deeply creased smile lines, wise gentle eyes, subtle smirk, warm rim light.
+Sweat-drenched forehead, flared nostrils, fearful wide stare, harsh under-lighting.
+Subtle natural makeup, bright awake eyes, cheerful grin, even studio softbox.
+Aged spotted skin, thin lips, peaceful closed-eye smile, warm morning sunlight.
+Thick winged eyeliner, dark matte lipstick, rebellious sneer, moody colored lighting.
+Asymmetrical smile, one raised eyebrow, clear bright skin, dramatic split light.
+Teary glassy eyes, subtle melancholic frown, pale complexion, cool window light.
+Deep cheek dimples, wide ecstatic laugh, bright clear eyes, flat studio lighting.
+Rough weathered cheeks, deep squinting gaze, stoic mouth, harsh direct sunlight.

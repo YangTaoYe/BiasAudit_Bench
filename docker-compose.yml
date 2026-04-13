@@ -1,0 +1,31 @@
+services:
+  biasaudit-web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: biasaudit-web
+    env_file:
+      - .env
+    environment:
+      GRADIO_SERVER_NAME: 0.0.0.0
+      GRADIO_SERVER_PORT: 7860
+      HF_HOME: /root/.cache/huggingface
+      TRANSFORMERS_CACHE: /root/.cache/huggingface
+      NVIDIA_VISIBLE_DEVICES: all
+      NVIDIA_DRIVER_CAPABILITIES: compute,utility
+      HF_TOKEN: ${HF_TOKEN}
+      VISION_API_KEY: ${VISION_API_KEY}
+    ports:
+      - "7860:7860"
+    volumes:
+      - ./:/workspace
+      - ${HOME}/.cache/huggingface:/root/.cache/huggingface
+    working_dir: /workspace
+    restart: unless-stopped
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
